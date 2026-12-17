@@ -1,5 +1,5 @@
 {
-  "updated": "",
+  "updated": "2026-12-17T09:33:55.000Z",
   "settings": [
     {
       "key": "site_name",
@@ -284,7 +284,7 @@
     },
     {
       "slug": "longevity-check-laborwerte",
-      "status": "published",
+      "status": "draft",
       "featured": "ja",
       "date": "2026-12-11",
       "category": "ratgeber",
@@ -301,7 +301,7 @@
     },
     {
       "slug": "testosteronmangel-erkennen",
-      "status": "published",
+      "status": "draft",
       "featured": "",
       "date": "2026-12-10",
       "category": "artikel",
@@ -318,7 +318,7 @@
     },
     {
       "slug": "muskeln-krafttraining-kreatin-ab-40",
-      "status": "published",
+      "status": "draft",
       "featured": "",
       "date": "2026-12-10",
       "category": "ratgeber",
@@ -335,7 +335,7 @@
     },
     {
       "slug": "bauchfett-abnehmspritze",
-      "status": "published",
+      "status": "draft",
       "featured": "",
       "date": "2026-12-09",
       "category": "artikel",
@@ -352,7 +352,7 @@
     },
     {
       "slug": "schlaf-hormone-gesundheit",
-      "status": "published",
+      "status": "draft",
       "featured": "",
       "date": "2026-12-09",
       "category": "ratgeber",
