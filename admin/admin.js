@@ -28,9 +28,9 @@
       body: body ? JSON.stringify(body) : undefined
     }).catch(function () { throw fail('No connection to GitHub. Check your internet and try again.', 0); }).then(function (r) {
       if (r.ok) return raw === 'blob' ? r.blob() : r.json();
-      if (r.status === 401) throw fail('Your access key is wrong or has expired. Log out and log in with a new key.', 401);
-      if (r.status === 403) throw fail('GitHub refused this. Your access key needs the permission “Contents: Read and write” for this blog. If it has it, wait a few minutes and try again.', 403);
-      if (r.status === 404) throw fail('This access key cannot open the blog. Check that it is allowed to use the repository “' + CFG.repo + '”.', 404);
+      if (r.status === 401) throw fail('The connection to GitHub has expired. Log out, then click “Forgot the password?” to set it up again.', 401);
+      if (r.status === 403) throw fail('GitHub refused this. The token needs the permission “Contents: Read and write” for this blog. If it has it, wait a few minutes and try again.', 403);
+      if (r.status === 404) throw fail('The blog could not be opened. Check that the token is allowed to use the repository “' + CFG.repo + '”.', 404);
       throw fail('GitHub reported an error (' + r.status + '). Please try again.', r.status);
     });
   }
@@ -40,7 +40,7 @@
 
   /* Applies change(data) to the newest content on GitHub and saves it, with new photos, as one commit.
      If someone else saved in between, it starts again from their version, so nobody's post is lost. */
-  function save(message, change, photos) {
+  function save(message, change, photos, files) {
     var shas = {}, tries = 0;
     photos = photos || [];
     function upload() {
@@ -61,6 +61,7 @@
           var tree = [{ path: DATA, mode: '100644', type: 'blob', content: JSON.stringify(data, null, 2) }]
             .concat(Object.keys(shas).map(function (p) { return { path: p, mode: '100644', type: 'blob', sha: shas[p] }; }))
             .concat(gone.map(function (p) { return { path: p, mode: '100644', type: 'blob', sha: null }; }));
+          (files || []).forEach(function (f) { tree.push({ path: f.path, mode: '100644', type: 'blob', content: f.content }); });
           return gh('POST', '/git/trees', { base_tree: base, tree: tree });
         })
         .then(function (t) { return gh('POST', '/git/commits', { message: message, tree: t.sha, parents: [head], author: CFG.author, committer: CFG.author }); })
@@ -127,21 +128,96 @@
     });
   }
 
+  /* ---------- password ----------
+     The site has no server, so the GitHub key that allows saving is kept in admin/login.json, locked
+     (AES-256) with the password. The file is public: only a long password keeps it safe. */
+  var LOCK = 'admin/login.json', ROUNDS = 1000000;
+  function b64(buf) { return btoa(String.fromCharCode.apply(null, new Uint8Array(buf))); }
+  function unb64(t) { return Uint8Array.from(atob(t), function (c) { return c.charCodeAt(0); }); }
+  function cleanPw(p) { return String(p).trim().normalize('NFC'); }
+  function lockKey(pw, salt, rounds) {
+    return crypto.subtle.importKey('raw', new TextEncoder().encode(cleanPw(pw)), 'PBKDF2', false, ['deriveKey'])
+      .then(function (k) { return crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: salt, iterations: rounds }, k, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']); });
+  }
+  function lock(secret, pw) {
+    var salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+    return lockKey(pw, salt, ROUNDS).then(function (k) { return crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, k, new TextEncoder().encode(secret)); })
+      .then(function (d) { return { v: 1, rounds: ROUNDS, salt: b64(salt), iv: b64(iv), data: b64(d) }; });
+  }
+  function unlock(box, pw) {
+    return lockKey(pw, unb64(box.salt), box.rounds).then(function (k) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64(box.iv) }, k, unb64(box.data)); })
+      .then(function (d) { return new TextDecoder().decode(d); }, function () { throw fail('Wrong password. Please try again.', 'password'); });
+  }
+  function readLock() { // right after the setup the file is on GitHub but not on the site yet
+    return fetch('login.json', { cache: 'no-store' }).then(function (r) { if (r.ok) return r.json(); throw 0; })
+      .catch(function () { return fetch(CFG.api + '/repos/' + CFG.owner + '/' + CFG.repo + '/contents/' + LOCK + '?ref=' + CFG.branch, { cache: 'no-store', headers: { Accept: 'application/vnd.github.raw+json' } }).then(function (r) { if (r.ok) return r.json(); if (r.status === 404) return null; throw fail('The login could not be loaded. Please try again in a few minutes.'); }); });
+  }
+  function newPassword() { // 16 random characters without look-alikes, about 78 bits
+    var abc = 'abcdefghjkmnpqrstuvwxyz23456789', out = '', b = new Uint8Array(1);
+    while (out.replace(/-/g, '').length < 16) { crypto.getRandomValues(b); if (b[0] >= 248) continue; out += (out.replace(/-/g, '').length % 4 === 0 && out ? '-' : '') + abc[b[0] % 31]; }
+    return out;
+  }
+  function weak(p) {
+    p = cleanPw(p);
+    if (p.length < 14) return 'Please use at least 14 characters.';
+    if (/uro|klini|khalja|passwor|blog|admin|1234|qwert/i.test(p)) return 'Please avoid words that are easy to guess, such as the clinic’s name.';
+    if (new Set(p.toLowerCase()).size < 8) return 'Please use more different characters.';
+    return '';
+  }
+  function storeLock(pw) {
+    return lock(token, pw).then(function (box) { return save('Set admin password', function () { }, [], [{ path: LOCK, content: JSON.stringify(box, null, 2) }]); });
+  }
+  var PWFIELD = '<label class="field"><span>Your password</span><input type="text" id="newpw" autocomplete="new-password" spellcheck="false" autocapitalize="off" required></label><button type="button" class="btn" id="copy">Copy password</button>' +
+    '<p class="hint">Save it in your password manager or write it down. Nobody can look it up later. You may type your own instead, with at least 14 characters.</p>';
+  function bindPw() {
+    $('#newpw').value = newPassword();
+    $('#copy').onclick = function () { navigator.clipboard.writeText($('#newpw').value).then(function () { $('#copy').textContent = 'Copied'; }, function () { $('#newpw').select(); }); };
+  }
+
   /* ---------- login ---------- */
   function vLogin(msg) {
-    var make = 'https://github.com/settings/personal-access-tokens/new?name=' + encodeURIComponent('URO Blog admin') + '&target_name=' + encodeURIComponent(CFG.owner) + '&expires_in=365&contents=write';
-    app.innerHTML = '<main class="login"><img src="../assets/logo-mark.svg" alt="" width="56" height="56"><h1>Blog admin</h1><p>Log in to post, edit and delete.</p>' +
-      '<form id="login"><label class="field"><span>Access key</span><input type="password" id="key" autocomplete="current-password" required placeholder="github_pat_…"></label>' +
+    app.innerHTML = '<p class="loading">Loading …</p>';
+    readLock().then(function (box) { if (box) vPassword(box, msg); else vSetup(msg); }).catch(function (e) { app.innerHTML = '<p class="loading">' + esc(e.message || 'The login could not be loaded.') + '</p>'; });
+  }
+  function vPassword(box, msg) {
+    app.innerHTML = '<main class="login"><img src="../assets/logo-mark.svg" alt="" width="56" height="56"><h1>Blog admin</h1><p>Enter your password to post, edit and delete.</p>' +
+      '<form id="login"><input type="text" name="username" value="Blog admin" autocomplete="username" hidden><label class="field"><span>Password</span><input type="password" id="pw" autocomplete="current-password" required></label>' +
       '<label class="check"><input type="checkbox" id="remember"> Stay logged in on this computer</label>' +
       '<p class="error" id="login-err" role="alert">' + esc(msg || '') + '</p><button class="btn solid wide">Log in</button></form>' +
-      '<details><summary>I don’t have an access key yet</summary><ol><li>Open <a href="' + esc(make) + '" target="_blank" rel="noopener">GitHub’s “new token” page</a> and sign in as <b>' + esc(CFG.owner) + '</b>.</li>' +
-      '<li>Under <b>Repository access</b> choose <b>Only select repositories</b> and pick <b>' + esc(CFG.repo) + '</b>.</li><li>Under <b>Permissions</b>, check that <b>Contents</b> is set to <b>Read and write</b>.</li>' +
-      '<li>Click <b>Generate token</b>, copy it and paste it above.</li></ol><p>Treat the key like a password: anyone who has it can change the blog.</p></details></main>';
+      '<button class="textlink" id="again">Forgot the password?</button></main>';
+    $('#pw').focus();
+    $('#again').onclick = function () { vSetup('', box); };
     $('#login').onsubmit = function (e) {
-      e.preventDefault(); var b = $('#login button'); token = $('#key').value.trim(); if (!token) return;
-      b.disabled = true; b.textContent = 'Checking …';
-      loadDb().then(function (d) { db = d; keepKey(token, $('#remember').checked); vHome(); })
-        .catch(function (x) { token = ''; b.disabled = false; b.textContent = 'Log in'; $('#login-err').textContent = x.status === 401 ? 'This access key is wrong or has expired.' : x.message; });
+      e.preventDefault(); var b = $('#login button'); b.disabled = true; b.textContent = 'Checking …'; $('#login-err').textContent = '';
+      unlock(box, $('#pw').value).then(function (k) { token = k; return loadDb(); }).then(function (d) { db = d; keepKey(token, $('#remember').checked); vHome(); })
+        .catch(function (x) { token = ''; b.disabled = false; b.textContent = 'Log in'; $('#login-err').textContent = x.status === 401 ? 'The password is right, but the connection to GitHub has expired. Click “Forgot the password?” to set it up again.' : x.message || 'Something went wrong. Please try again.'; });
+    };
+  }
+  function vSetup(msg, box) {
+    var make = 'https://github.com/settings/personal-access-tokens/new?name=' + encodeURIComponent('URO Blog admin') + '&target_name=' + encodeURIComponent(CFG.owner) + '&expires_in=365&contents=write';
+    app.innerHTML = '<main class="login"><img src="../assets/logo-mark.svg" alt="" width="56" height="56"><h1>' + (box ? 'New password' : 'First-time setup') + '</h1><p>You do this once. After that, you only need your password.</p><form id="setup">' +
+      '<h2>1. Allow this page to save posts</h2><p><a class="btn" href="' + esc(make) + '" target="_blank" rel="noopener">Open GitHub</a></p><ol><li>Sign in as <b>' + esc(CFG.owner) + '</b>.</li>' +
+      '<li>Under <b>Repository access</b>, choose <b>Only select repositories</b> and pick <b>' + esc(CFG.repo) + '</b>.</li><li>Check that <b>Contents</b> says <b>Read and write</b>.</li><li>Click <b>Generate token</b> and copy it.</li></ol>' +
+      '<label class="field"><span>Paste the token here</span><input type="password" id="key" autocomplete="off" required placeholder="github_pat_…"></label><h2>2. Your password</h2>' + PWFIELD +
+      '<p class="error" id="login-err" role="alert">' + esc(msg || '') + '</p><button class="btn solid wide" id="finish">Finish setup</button></form>' + (box ? '<button class="textlink" id="again">Back to login</button>' : '') + '</main>';
+    bindPw(); window.scrollTo(0, 0);
+    if (box) $('#again').onclick = function () { vPassword(box); };
+    $('#setup').onsubmit = function (e) {
+      e.preventDefault(); var b = $('#finish'), err = $('#login-err'), k = $('#key').value.trim(), pw = $('#newpw').value, w = weak(pw);
+      // Only a key limited to chosen repositories may be stored, never one that opens the whole account
+      err.textContent = !/^github_pat_\w{20,}$/.test(k) ? 'That is not the right token. It starts with “github_pat_”.' : w; if (err.textContent) return;
+      b.disabled = true; b.textContent = 'Saving …'; token = k;
+      loadDb().then(function () { return storeLock(pw); }).then(function () { keepKey(token, false); vHome(); toast('Setup finished. From now on, log in with your password.'); })
+        .catch(function (x) { token = ''; b.disabled = false; b.textContent = 'Finish setup'; err.textContent = x.status === 401 ? 'GitHub does not accept this token. Please copy it again.' : x.status === 403 || x.status === 404 ? 'This token is not allowed to save. Create a new one and check the repository and “Contents: Read and write”.' : x.message || 'Something went wrong. Please try again.'; });
+    };
+  }
+  function changePassword() {
+    dialog.innerHTML = '<form><h2>Change password</h2>' + PWFIELD + '<p class="error" id="pw-err" role="alert"></p><div class="actions"><button type="button" class="btn" data-no>Cancel</button><button class="btn solid" data-yes>Save password</button></div></form>';
+    bindPw(); dialog.oncancel = null; dialog.showModal(); $('[data-no]', dialog).onclick = function () { dialog.close(); };
+    $('form', dialog).onsubmit = function (e) {
+      e.preventDefault(); var pw = $('#newpw').value, w = weak(pw), b = $('[data-yes]', dialog); $('#pw-err').textContent = w; if (w) return;
+      b.disabled = true; b.textContent = 'Saving …';
+      storeLock(pw).then(function () { dialog.close(); toast('Password changed. It works everywhere in about a minute.'); }).catch(function (x) { b.disabled = false; b.textContent = 'Save password'; $('#pw-err').textContent = x.message; });
     };
   }
 
@@ -150,11 +226,12 @@
   function vHome() {
     ed = null; document.title = 'Blog admin';
     var n = db.posts.length, v = db.posts.filter(function (p) { return p.video_url; }).length, d = db.posts.filter(isDraft).length;
-    app.innerHTML = '<header class="top"><div class="wrap"><b>Blog admin</b><span class="grow"></span><a class="btn" href="../" target="_blank" rel="noopener">View blog</a><button class="btn" id="logout">Log out</button></div></header>' +
+    app.innerHTML = '<header class="top"><div class="wrap"><b>Blog admin</b><span class="grow"></span><a class="btn" href="../" target="_blank" rel="noopener">View blog</a><button class="btn" id="password">Password</button><button class="btn" id="logout">Log out</button></div></header>' +
       '<main class="wrap"><section class="profile"><span class="avatar"><img src="../assets/logo-mark.svg" alt=""></span><div><h1>' + esc(setting('blog_title') || 'Blog') + '</h1><p>' + esc(setting('blog_tagline')) + '</p>' +
       '<p class="stats"><span><b>' + (n - v) + '</b> articles</span><span><b>' + v + '</b> videos</span><span><b>' + d + '</b> drafts</span></p></div><button class="btn solid big" id="new">+ New post</button></section>' +
       '<div class="bar"><div class="tabs" role="group" aria-label="Show">' + [['all', 'All'], ['articles', 'Articles'], ['videos', 'Videos'], ['drafts', 'Drafts']].map(function (f) { return '<button data-filter="' + f[0] + '" aria-pressed="' + (filter === f[0]) + '">' + f[1] + '</button>'; }).join('') + '</div>' +
       '<input type="search" id="q" placeholder="Search posts" aria-label="Search posts" value="' + esc(query) + '"></div><div id="grid" class="grid"></div></main>';
+    $('#password').onclick = changePassword;
     $('#logout').onclick = function () { dropKey(); vLogin(); };
     $('#new').onclick = function () { vEdit(null); };
     $('#q').oninput = function () { query = this.value; grid(); };
