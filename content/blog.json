@@ -1,0 +1,452 @@
+{
+  "updated": "",
+  "settings": [
+    {
+      "key": "site_name",
+      "de": "URO Kliniken",
+      "en": ""
+    },
+    {
+      "key": "blog_title",
+      "de": "URO Kliniken Blog",
+      "en": "URO Kliniken Blog"
+    },
+    {
+      "key": "blog_tagline",
+      "de": "Urologie, Hormone und Männergesundheit – verständlich erklärt von unseren Fachärzten.",
+      "en": "Urology, hormones and men's health – explained clearly by our specialists."
+    },
+    {
+      "key": "website_url",
+      "de": "",
+      "en": ""
+    },
+    {
+      "key": "booking_url",
+      "de": "",
+      "en": ""
+    },
+    {
+      "key": "about_title",
+      "de": "Über uns",
+      "en": "About us"
+    },
+    {
+      "key": "about_text",
+      "de": "Die URO Kliniken sind die urologischen Facharztpraxen von Prof. Dr. med. Ehsan Khaljani, F.E.B.U., MBA in Berlin-Friedenau, Werder (Havel) und Hamburg-Sasel. Wir decken die gesamte Urologie ab – von der Vorsorge über Vasektomien bis zur spezialisierten Therapie – und begleiten Männer im Longevity-Programm.\n\nIm Blog ordnen wir aktuelle Studien ein und erklären Themen aus Urologie, Hormonen und Männergesundheit. Die Beiträge dienen der allgemeinen Information und ersetzen keine ärztliche Beratung.",
+      "en": "URO Kliniken are the urology practices of Prof. Dr. med. Ehsan Khaljani, F.E.B.U., MBA in Berlin-Friedenau, Werder (Havel) and Hamburg-Sasel. We cover the full range of urology – from screening and vasectomy to specialised therapy – and support men in our longevity programme.\n\nIn this blog we put current studies into context and explain topics from urology, hormones and men's health. The posts are general information and do not replace medical advice."
+    },
+    {
+      "key": "cta_title",
+      "de": "Termin bei den URO Kliniken",
+      "en": "Book an appointment with URO Kliniken"
+    },
+    {
+      "key": "cta_text",
+      "de": "Sie möchten ein Thema persönlich besprechen? Buchen Sie online über Doctolib – in Berlin-Friedenau, Werder (Havel) oder Hamburg-Sasel.",
+      "en": "Would you like to discuss a topic in person? Book online via Doctolib – in Berlin-Friedenau, Werder (Havel) or Hamburg-Sasel."
+    },
+    {
+      "key": "social_youtube",
+      "de": "https://www.youtube.com/@UROkliniken",
+      "en": ""
+    },
+    {
+      "key": "social_facebook",
+      "de": "",
+      "en": ""
+    },
+    {
+      "key": "social_instagram",
+      "de": "",
+      "en": ""
+    },
+    {
+      "key": "logo_url",
+      "de": "",
+      "en": ""
+    },
+    {
+      "key": "imprint_text",
+      "de": "Angaben gemäß § 5 DDG\n\nProf. Dr. med. Ehsan Khaljani, F.E.B.U., MBA\n\nPraxis URO Werder\nBrandenburger Straße 1b, 14542 Werder (Havel)\nTel.: 03327 741 13 51 · Fax: 030 22 187 083\nE-Mail: anmeldung.urowerder@gmail.com\n\nPraxis URO Friedenau\nNiedstraße 22, 12159 Berlin\nTel.: 030 826 85 083 · Fax: 030 22 187 083\nE-Mail: urofriedenau@gmail.com\n\nPraxis URO Sasel\nBauernvogtkoppel 1 B, 22393 Hamburg\nTel.: 040 18067544\nE-Mail: urologiesasel@gmail.com\n\nBSNR: 830322000 · LANR: 632398667\n\nBerufsrechtliche Angaben\nGesetzliche Berufsbezeichnung: Arzt (verliehen in der Bundesrepublik Deutschland).\nZuständige Kammern: Ärztekammer Berlin (www.aerztekammer-berlin.de), Landesärztekammer Brandenburg (www.laekb.de).\nBerufsordnung: www.aerztekammer-berlin.de, www.laekb.de\nKassenärztliche Vereinigung: KV Brandenburg (www.kvbb.de)\n\nSteuernummer: 048/238/09064\n\nHaftungshinweis\nTrotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich. Alle Inhalte dieser Website dienen ausschließlich allgemeinen Informationszwecken und ersetzen keine individuelle medizinische Beratung.",
+      "en": ""
+    },
+    {
+      "key": "privacy_text",
+      "de": "",
+      "en": ""
+    }
+  ],
+  "posts": [
+    {
+      "slug": "longevity-programm",
+      "status": "published",
+      "featured": "ja",
+      "date": "2026-12-08",
+      "category": "kliniken",
+      "author": "prof-khaljani",
+      "image_url": "",
+      "video_url": "",
+      "title_de": "Das Longevity-Programm für Männer: So läuft es ab",
+      "title_en": "The longevity programme for men: how it works",
+      "lead_de": "Ein modulares Präventionsprogramm über 3, 6 oder 12 Monate – mit Diagnostik, Hormon- und Gewichtsmanagement und festen Meilensteinen. Wir erklären, wie der Einstieg funktioniert und was Sie erwartet.",
+      "lead_en": "A modular prevention programme over 3, 6 or 12 months – with diagnostics, hormone and weight management and set milestones. Here is how to start and what to expect.",
+      "body_de": "## Was ist das Longevity-Programm?\nDas Longevity-Programm der URO Kliniken ist ein modulares, individuell abgestimmtes Präventionsprogramm für Männer. Es verbindet Diagnostik und Laborwerte mit Hormon- und Gewichtsmanagement, Ernährung und Lebensstil.\n\nDer Start ist ein **kostenloses Video-Erstgespräch über Doctolib**. Darin klären wir Ihre Ziele, Ihre Gesundheitsgeschichte und welche Programmlaufzeit zu Ihnen passt.\n\n## Drei Programmlaufzeiten\n- **Einstieg (3 Monate):** Basis-Diagnostik und Laborbefunde, Ernährungs- und Lifestyle-Coaching, zwei Meilenstein-Gespräche.\n- **Intensiv (6 Monate):** erweiterte Diagnostik, individuelle Therapiepfade, vier Meilenstein-Gespräche, Supplement-Empfehlungen.\n- **Transformation (12 Monate):** vollständige Diagnostik und Biomarker, Hormonoptimierung und Gewicht, Quartals-Meilensteine, Supplement-Empfehlungen.\n\n## Zwei Therapiepfade\n### Pfad A: Gewicht und Hormone\nFür Patienten, bei denen zunächst eine Gewichtsnormalisierung medizinisch sinnvoll ist, bevor eine Hormontherapie beginnt. Ernährung, Bewegung und medikamentöse Begleitung werden kombiniert.\n\n### Pfad B: direkte Hormontherapie\nFür Patienten, die medizinisch geeignet sind, direkt mit der Hormonoptimierung zu beginnen – ohne vorherige Phase der Gewichtsreduktion.\n\n## Der 12-Monats-Meilensteinplan\n1. **Monat 0 – Start:** Video-Erstgespräch, Zielsetzung, Wahl von Programm und Therapiepfad.\n2. **Monat 1 – Diagnostik:** Blutbild, Hormonstatus (Testosteron, DHEA, PSA), Stoffwechselwerte und Körperzusammensetzung.\n3. **Monat 3 – erste Zwischenbilanz:** Laborkontrolle, Überprüfung der Ziele, Anpassung der Therapie.\n4. **Monat 6 – Halbzeit:** erweiterte Labordiagnostik, gegebenenfalls Supplement-Protokoll, Anpassung von Hormontherapie und Ernährung.\n5. **Monat 9 – Feinabstimmung:** Optimierung aller Bausteine, weitere Themen der Männergesundheit nach Bedarf.\n6. **Monat 12 – Jahresbilanz:** Vergleich von Ausgangs- und Endwerten und ein persönlicher Gesundheitsplan für die Folgejahre.\n\n## Welche Themen das Programm abdeckt\nHormontherapie, Gewichtsmanagement, Muskelmasse und Fitness, erektile Dysfunktion, Haarausfall, Fertilität, Prostataerkrankungen, Biomarker und Laborkontrolle, Nahrungsergänzungsmittel sowie Stressmanagement.\n\n## So starten Sie\nBuchen Sie das kostenlose Video-Erstgespräch online über Doctolib. Das Programm wird in Berlin-Friedenau und Hamburg-Sasel angeboten.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "## What is the longevity programme?\nThe URO Kliniken longevity programme is a modular, individually tailored prevention programme for men. It combines diagnostics and lab tests with hormone and weight management, nutrition and lifestyle.\n\nIt starts with a **free first video consultation via Doctolib**. We clarify your goals, your health history and which programme length suits you.\n\n## Three programme lengths\n- **Start (3 months):** basic diagnostics and lab results, nutrition and lifestyle coaching, two milestone reviews.\n- **Intensive (6 months):** extended diagnostics, individual treatment paths, four milestone reviews, supplement recommendations.\n- **Transformation (12 months):** full diagnostics and biomarkers, hormone optimisation and weight, quarterly milestones, supplement recommendations.\n\n## Two treatment paths\n### Path A: weight and hormones\nFor patients for whom normalising weight first is medically sensible before hormone therapy begins. Nutrition, exercise and medication support are combined.\n\n### Path B: direct hormone therapy\nFor patients who are medically suitable to start hormone optimisation straight away, without a weight-loss phase first.\n\n## The 12-month milestone plan\n1. **Month 0 – start:** video consultation, goals, choice of programme and treatment path.\n2. **Month 1 – diagnostics:** blood count, hormone status (testosterone, DHEA, PSA), metabolic values and body composition.\n3. **Month 3 – first review:** lab check, review of goals, adjustment of therapy.\n4. **Month 6 – halfway:** extended lab diagnostics, a supplement protocol if needed, adjustment of hormone therapy and nutrition.\n5. **Month 9 – fine-tuning:** optimising every part, further men's health topics as needed.\n6. **Month 12 – annual review:** comparison of starting and final values and a personal health plan for the years ahead.\n\n## Topics the programme covers\nHormone therapy, weight management, muscle mass and fitness, erectile dysfunction, hair loss, fertility, prostate conditions, biomarkers and lab checks, supplements and stress management.\n\n## How to start\nBook the free first video consultation online via Doctolib. The programme is offered in Berlin-Friedenau and Hamburg-Sasel.\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": ""
+    },
+    {
+      "slug": "unsere-standorte",
+      "status": "published",
+      "featured": "ja",
+      "date": "2026-12-07",
+      "category": "kliniken",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "",
+      "title_de": "Drei Praxen, ein Anspruch: unsere Standorte im Überblick",
+      "title_en": "Three practices, one standard: our locations at a glance",
+      "lead_de": "Berlin-Friedenau, Werder (Havel) und Hamburg-Sasel: Welche Praxis wen behandelt, wie Sie Termine buchen und wo es eine Videosprechstunde gibt.",
+      "lead_en": "Berlin-Friedenau, Werder (Havel) and Hamburg-Sasel: which practice treats whom, how to book and where video consultations are available.",
+      "body_de": "## URO Werder – für alle Kassen\nBrandenburger Straße 1b, 14542 Werder (Havel). Hier behandeln wir Patientinnen und Patienten aller gesetzlichen Kassen sowie Privatversicherte und Selbstzahler. In Werder gibt es außerdem ein **Vasektomie-Zentrum**.\n\nSprechzeiten:\n- Mo 8–10 Uhr: Rezeptabholung, Termine\n- Di 8–11 Uhr: Injektionen, Blutentnahmen; 11:30–13 Uhr Videosprechstunde\n- Mi und Do 8–20 Uhr: Sprechstunde (13–14 Uhr Mittag)\n- Fr geschlossen, Online-Terminvereinbarung\n\nTelefon 03327 741 13 51. Vasektomien und akute Notfälle: 03327 740 74 11 (nur in den Sprechzeiten).\n\n## URO Friedenau – Privatpraxis in Berlin\nNiedstraße 22, 12159 Berlin. Privatpraxis für Privatversicherte und Selbstzahler. Termine nach Vereinbarung, online und telefonisch unter 030 826 85 083.\n\n## URO Sasel – Privatpraxis in Hamburg\nBauernvogtkoppel 1 B, 22393 Hamburg. Privatpraxis für Privatversicherte und Selbstzahler. Termine nach Vereinbarung, online und telefonisch unter 040 18067544.\n\n## Termine online buchen\nAlle drei Praxen sind über Doctolib buchbar – rund um die Uhr. Klicken Sie oben auf „Termin buchen“ und wählen Sie Ihren Standort.",
+      "body_en": "## URO Werder – for all insurances\nBrandenburger Straße 1b, 14542 Werder (Havel). Here we treat patients with any statutory insurance as well as privately insured and self-paying patients. Werder also has a **vasectomy centre**.\n\nOpening hours:\n- Mon 8–10 am: prescriptions, appointments\n- Tue 8–11 am: injections, blood tests; 11:30 am–1 pm video consultation\n- Wed and Thu 8 am–8 pm: consultations (lunch 1–2 pm)\n- Fri closed, online booking\n\nPhone 03327 741 13 51. Vasectomies and acute emergencies: 03327 740 74 11 (during opening hours only).\n\n## URO Friedenau – private practice in Berlin\nNiedstraße 22, 12159 Berlin. Private practice for privately insured and self-paying patients. Appointments by arrangement, online or by phone on 030 826 85 083.\n\n## URO Sasel – private practice in Hamburg\nBauernvogtkoppel 1 B, 22393 Hamburg. Private practice for privately insured and self-paying patients. Appointments by arrangement, online or by phone on 040 18067544.\n\n## Book online\nAll three practices can be booked via Doctolib, around the clock. Click \"Book appointment\" at the top and choose your location.",
+      "sources": ""
+    },
+    {
+      "slug": "kreatin-gedaechtnis",
+      "status": "published",
+      "featured": "",
+      "date": "2026-11-18",
+      "category": "video",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "https://www.youtube.com/shorts/rvnuN8OU3cM",
+      "title_de": "Kann Kreatin das Gedächtnis verbessern?",
+      "title_en": "Can creatine improve memory?",
+      "lead_de": "Ein Review von 2023 schien einen positiven Effekt zu zeigen – bis ein Rechenfehler entdeckt wurde. Was nach der Korrektur übrig bleibt.",
+      "lead_en": "A 2023 review seemed to show a benefit – until a statistical error was found. What remains after the correction.",
+      "body_de": "Eine systematische Übersichtsarbeit aus dem Jahr 2023 deutete zunächst darauf hin, dass Kreatin das Gedächtnis verbessert, besonders bei älteren Erwachsenen. Später fiel auf, dass Teilnehmende doppelt gezählt worden waren.\n\nNach der Korrektur zeigte sich insgesamt kein signifikanter Effekt. Nur bei 66- bis 76-Jährigen blieb ein kleiner positiver Effekt – auf einer schmalen Datengrundlage. Ein interessantes Signal, aber noch kein Beweis.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "A 2023 systematic review first suggested that creatine improves memory, especially in older adults. Later it emerged that participants had been counted twice.\n\nAfter the correction there was no significant overall effect. Only in people aged 66 to 76 did a small positive effect remain – based on limited data. An interesting signal, but not yet proof.\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": ""
+    },
+    {
+      "slug": "muskeln-ab-50",
+      "status": "published",
+      "featured": "",
+      "date": "2026-11-17",
+      "category": "video",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "https://www.youtube.com/shorts/4I250620GtQ",
+      "title_de": "Muskeln ab 50: Was Krafttraining und Kreatin wirklich bewirken",
+      "title_en": "Muscle after 50: what strength training and creatine really do",
+      "lead_de": "Ab 50 nimmt die Muskelmasse ab. Warum Krafttraining die Grundlage ist und was eine Meta-Analyse mit 22 Studien zu Kreatin zeigt.",
+      "lead_en": "Muscle mass declines after 50. Why strength training is the foundation and what a meta-analysis of 22 studies shows about creatine.",
+      "body_de": "Ab etwa 50 Jahren nehmen Muskelmasse und Kraft zunehmend ab – Fachleute sprechen von Sarkopenie. Das ist normal, aber kein Schicksal.\n\nIm Video geht es darum, warum Krafttraining die Grundlage ist, wie Kreatin die schnelle Energiebereitstellung im Muskel unterstützt und was eine Meta-Analyse mit 22 Studien und 721 Teilnehmenden über 50 Jahren zeigt.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "From around 50, muscle mass and strength decline – specialists call it sarcopenia. It is normal, but not inevitable.\n\nThe video explains why strength training is the foundation, how creatine supports fast energy supply in muscle, and what a meta-analysis of 22 studies with 721 participants over 50 shows.\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": ""
+    },
+    {
+      "slug": "schnarchen-testosteron",
+      "status": "published",
+      "featured": "",
+      "date": "2026-11-16",
+      "category": "video",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "https://www.youtube.com/shorts/F88Xu-rN1To",
+      "title_de": "Schnarchen & Testosteron: Was Schlafapnoe mit Ihren Hormonen zu tun hat",
+      "title_en": "Snoring & testosterone: how sleep apnoea affects your hormones",
+      "lead_de": "Wie eine obstruktive Schlafapnoe den Testosteronspiegel beeinflussen kann und warum sie vor einer Testosterontherapie abgeklärt werden sollte.",
+      "lead_en": "How obstructive sleep apnoea can affect testosterone and why it should be checked before testosterone therapy.",
+      "body_de": "Bei einer obstruktiven Schlafapnoe verengen sich die oberen Atemwege im Schlaf wiederholt. Die Atmung setzt aus, die Sauerstoffsättigung sinkt und kurze Weckreaktionen zerstückeln den Schlaf.\n\nIm Video: was dabei im Körper passiert, wie Schlafmangel das Tages-Testosteron beeinflussen kann, welche Warnzeichen es gibt – und warum eine Schlafapnoe vor einer Testosterontherapie abgeklärt werden sollte.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "In obstructive sleep apnoea the upper airways repeatedly narrow during sleep. Breathing stops, oxygen saturation falls and brief awakenings fragment sleep.\n\nThe video covers what happens in the body, how sleep loss can affect daytime testosterone, which warning signs to watch for – and why sleep apnoea should be checked before testosterone therapy.\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": ""
+    },
+    {
+      "slug": "retatrutide",
+      "status": "published",
+      "featured": "",
+      "date": "2026-11-13",
+      "category": "video",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "https://www.youtube.com/shorts/pfeA7cQEz6s",
+      "title_de": "Retatrutide: Was bewirkt der Dreifach-Agonist?",
+      "title_en": "Retatrutide: what does the triple agonist do?",
+      "lead_de": "Retatrutide wirkt an drei Hormonrezeptoren. Wir ordnen Studiendaten, Nebenwirkungen und Zulassungsstatus ein.",
+      "lead_en": "Retatrutide acts on three hormone receptors. We put study data, side effects and approval status into context.",
+      "body_de": "Retatrutide wirkt an drei Hormonrezeptoren (GLP-1, GIP und Glukagon). In Studien verloren Teilnehmende bis zu 28 % ihres Körpergewichts.\n\n**Wichtig:** Retatrutide ist derzeit nicht zugelassen. Präparate aus dem Internet sind ungeprüft – sprechen Sie mit Ihrer Ärztin oder Ihrem Arzt.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "Retatrutide acts on three hormone receptors (GLP-1, GIP and glucagon). In studies, participants lost up to 28% of their body weight.\n\n**Important:** retatrutide is not currently approved. Products from the internet are unverified – talk to your doctor.\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": "Jastreboff AM et al. N Engl J Med 2023.\nEli Lilly: TRIUMPH-1 (05/2026), TRIUMPH-2/-3 (07/2026)."
+    },
+    {
+      "slug": "bauchfett-testosteron",
+      "status": "published",
+      "featured": "",
+      "date": "2026-11-12",
+      "category": "video",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "https://www.youtube.com/shorts/g2msOW0qERQ",
+      "title_de": "Bauchfett und Testosteron: Der Teufelskreis erklärt",
+      "title_en": "Belly fat and testosterone: the vicious circle explained",
+      "lead_de": "Warum viszerales Fett hormonell aktiv ist und wie Aromatase, Insulinresistenz und Entzündung den Testosteronhaushalt beeinflussen.",
+      "lead_en": "Why visceral fat is hormonally active and how aromatase, insulin resistance and inflammation affect testosterone.",
+      "body_de": "Bauchfett ist mehr als ein Energiespeicher: Viszerales Fettgewebe ist hormonell aktiv. Im Video geht es um die wichtigsten Mechanismen – die Umwandlung von Testosteron in Östradiol durch Aromatase, Insulinresistenz, chronische niedriggradige Entzündung und die gestörte Hormonachse.\n\nDaraus entsteht ein Teufelskreis aus Fettzunahme und Testosteronmangel. Die Studienlage zeigt: Gewichtsreduktion kann den Testosteronspiegel erhöhen.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "Belly fat is more than an energy store: visceral fat tissue is hormonally active. The video covers the key mechanisms – conversion of testosterone to oestradiol by aromatase, insulin resistance, chronic low-grade inflammation and the disturbed hormone axis.\n\nThe result is a vicious circle of weight gain and testosterone deficiency. Studies show that weight loss can raise testosterone levels.\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": ""
+    },
+    {
+      "slug": "kreatin-mythen",
+      "status": "published",
+      "featured": "",
+      "date": "2026-11-11",
+      "category": "video",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "https://www.youtube.com/shorts/BS_rSy6fgKI",
+      "title_de": "Kreatin: 3 Mythen im Faktencheck",
+      "title_en": "Creatine: 3 myths fact-checked",
+      "lead_de": "Macht Kreatin kahl, schädigt es die Nieren, ist es nur etwas für Bodybuilder? Was die Studienlage sagt.",
+      "lead_en": "Does creatine cause hair loss, harm the kidneys, or is it only for bodybuilders? What the evidence says.",
+      "body_de": "Wir prüfen die drei häufigsten Mythen anhand der aktuellen Studienlage. Kreatin erhöht die Phosphokreatinspeicher im Muskel und unterstützt so die Energiebereitstellung bei kurzen, intensiven Belastungen.\n\n**Wichtig:** Kreatin kann den Kreatininwert im Blut erhöhen, sodass die Nierenfunktion auffällig erscheinen kann. Informieren Sie Ihr Behandlungsteam vor einer Blutuntersuchung über die Einnahme. Bei bestehenden Nierenerkrankungen vorher ärztlich beraten lassen.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "We check the three most common myths against current evidence. Creatine increases phosphocreatine stores in muscle and so supports energy supply during short, intense effort.\n\n**Important:** creatine can raise blood creatinine, which can make kidney function look abnormal. Tell your care team before a blood test. With existing kidney disease, seek medical advice first.\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": ""
+    },
+    {
+      "slug": "cholesterin-testosteron",
+      "status": "published",
+      "featured": "",
+      "date": "2026-11-06",
+      "category": "video",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "https://www.youtube.com/shorts/fNyxdAYZQnk",
+      "title_de": "Vom Cholesterin zum Testosteron",
+      "title_en": "From cholesterol to testosterone",
+      "lead_de": "So bildet der Körper das männliche Sexualhormon – und wie daraus DHT und Östradiol entstehen.",
+      "lead_en": "How the body makes the male sex hormone – and how DHT and oestradiol are formed from it.",
+      "body_de": "Alles beginnt mit Cholesterin: Die Hypophyse setzt das luteinisierende Hormon (LH) frei. Im Hoden regt LH die Leydig-Zellen an, die Cholesterin über mehrere Schritte zu DHEA, Androstendion und schließlich Testosteron umbauen.\n\nIm Gewebe bildet die 5α-Reduktase daraus Dihydrotestosteron (DHT), die Aromatase Östradiol. Alle drei haben unterschiedliche Wirkungen und sind Teil eines fein abgestimmten Hormonsystems.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "It all starts with cholesterol: the pituitary releases luteinising hormone (LH). In the testes, LH stimulates the Leydig cells, which convert cholesterol in several steps to DHEA, androstenedione and finally testosterone.\n\nIn tissue, 5α-reductase turns it into dihydrotestosterone (DHT) and aromatase into oestradiol. All three have different effects and are part of a finely balanced hormone system.\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": ""
+    },
+    {
+      "slug": "semaglutid-select",
+      "status": "published",
+      "featured": "",
+      "date": "2026-11-04",
+      "category": "video",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "https://www.youtube.com/shorts/jarmmTKWz6I",
+      "title_de": "Semaglutid schützt das Herz: Was die SELECT-Studie zeigt",
+      "title_en": "Semaglutide protects the heart: what the SELECT trial shows",
+      "lead_de": "17.604 Teilnehmende: 20 % weniger schwere Herz-Kreislauf-Ereignisse unter Semaglutid im Vergleich zu Placebo.",
+      "lead_en": "17,604 participants: 20% fewer major cardiovascular events with semaglutide than with placebo.",
+      "body_de": "In der SELECT-Studie wurden 17.604 Menschen ab 45 Jahren mit einem BMI ab 27 und bestehender Herz-Kreislauf-Erkrankung, aber ohne Diabetes untersucht.\n\nSchwere Herz-Kreislauf-Ereignisse traten bei 6,5 % unter Semaglutid und bei 8,0 % unter Placebo auf – 20 % weniger. Nach zwei Jahren hatten die Teilnehmenden unter Semaglutid im Schnitt 9,4 % ihres Körpergewichts verloren.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "The SELECT trial studied 17,604 people aged 45 and over with a BMI of 27 or more and existing cardiovascular disease, but without diabetes.\n\nMajor cardiovascular events occurred in 6.5% with semaglutide and 8.0% with placebo – 20% fewer. After two years, participants on semaglutide had lost 9.4% of their body weight on average.\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": "Lincoff AM et al. Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes. N Engl J Med 2023."
+    },
+    {
+      "slug": "testosteron-herz-traverse",
+      "status": "published",
+      "featured": "",
+      "date": "2026-11-04",
+      "category": "video",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "https://www.youtube.com/shorts/pEFKaor9atU",
+      "title_de": "Ist Testosteron gefährlich fürs Herz? Das zeigt die TRAVERSE-Studie",
+      "title_en": "Is testosterone dangerous for the heart? What the TRAVERSE trial shows",
+      "lead_de": "Die größte Studie zur Herzsicherheit der Testosterontherapie – und warum Herzsicherheit nicht dasselbe ist wie allgemeine Sicherheit.",
+      "lead_en": "The largest study on the heart safety of testosterone therapy – and why heart safety is not the same as overall safety.",
+      "body_de": "In der TRAVERSE-Studie wurden 5.246 Männer zwischen 45 und 80 Jahren mit bestätigtem Testosteronmangel und Herz-Kreislauf-Erkrankung oder hohem Risiko untersucht. Schwere kardiovaskuläre Ereignisse traten bei 7,0 % unter Testosteron und bei 7,3 % unter Placebo auf.\n\nAber: In der Testosterongruppe gab es mehr Knochenbrüche (91 gegenüber 64 Männern) und häufiger akute Nierenschädigungen (2,3 % gegenüber 1,5 %).\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "The TRAVERSE trial studied 5,246 men aged 45 to 80 with confirmed testosterone deficiency and cardiovascular disease or high risk. Major cardiovascular events occurred in 7.0% with testosterone and 7.3% with placebo.\n\nHowever, the testosterone group had more fractures (91 vs 64 men) and more acute kidney injury (2.3% vs 1.5%).\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": ""
+    },
+    {
+      "slug": "schlafmangel-testosteron",
+      "status": "published",
+      "featured": "",
+      "date": "2026-11-04",
+      "category": "video",
+      "author": "redaktion",
+      "image_url": "",
+      "video_url": "https://www.youtube.com/shorts/a-egluHUXbc",
+      "title_de": "Eine Woche Schlafmangel – und das Testosteron sinkt?",
+      "title_en": "One week of sleep loss – and testosterone drops?",
+      "lead_de": "Eine kleine Studie: Fünf Stunden Schlaf pro Nacht senkten das Tages-Testosteron junger Männer um 10–15 %.",
+      "lead_en": "A small study: five hours of sleep a night lowered daytime testosterone in young men by 10–15%.",
+      "body_de": "Nur eine Woche mit fünf Stunden Schlaf pro Nacht – und das Testosteron junger, gesunder Männer sank tagsüber um 10–15 %. Laut den Forschenden entspricht das dem Effekt von 10 bis 15 Jahren Alterung.\n\n**Wichtig:** Es war eine kleine Studie mit zehn Teilnehmern. Die Ergebnisse lassen sich nicht automatisch auf alle übertragen.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "Just one week of five hours' sleep a night – and daytime testosterone in young, healthy men fell by 10–15%. According to the researchers, that equals the effect of 10 to 15 years of ageing.\n\n**Important:** it was a small study with ten participants. The results do not automatically apply to everyone.\n\n> **Note**\n> This post is general information and does not replace medical advice. Feel free to talk to us in one of our practices.",
+      "sources": "Leproult R, Van Cauter E. Effect of 1 Week of Sleep Restriction on Testosterone Levels in Young Healthy Men. JAMA 2011;305(21):2173–4."
+    },
+    {
+      "slug": "longevity-check-laborwerte",
+      "status": "published",
+      "featured": "ja",
+      "date": "2026-12-11",
+      "category": "ratgeber",
+      "author": "prof-khaljani",
+      "image_url": "https://images.unsplash.com/photo-1606206591513-adbfbdd7a177?w=1600&q=80&auto=format&fit=crop",
+      "video_url": "",
+      "title_de": "Longevity-Check: Diese Laborwerte sollten Männer kennen",
+      "title_en": "Longevity check: the lab values every man should know",
+      "lead_de": "Gesund älter werden beginnt mit Wissen über den eigenen Körper. Welche Werte die Kasse alle drei Jahre prüft, welche Männer zusätzlich kennen sollten – und was sie wirklich aussagen.",
+      "lead_en": "Ageing well starts with knowing your own body. Which values statutory insurance checks every three years, which ones men should know as well – and what they really tell you.",
+      "body_de": "## Warum Werte kennen?\nViele Erkrankungen, die Männer im Alter einschränken, entwickeln sich über Jahre ohne Beschwerden: erhöhte Blutfette, ein beginnender Diabetes, ein sinkender Testosteronspiegel oder eine nachlassende Nierenfunktion. Wer seine Werte kennt, kann früh gegensteuern – lange bevor Symptome auftreten.\n\nMesswerte haben noch einen zweiten Vorteil: Sie machen Fortschritt sichtbar. Ob eine Ernährungsumstellung, mehr Bewegung oder eine Therapie wirkt, zeigt sich nicht nur im Spiegel, sondern auch im Labor.\n\n## Was der Check-up 35 abdeckt\nGesetzlich Versicherte haben ab 35 Jahren alle drei Jahre Anspruch auf eine Gesundheitsuntersuchung, den sogenannten Check-up 35. Zwischen 18 und 34 Jahren gibt es ihn einmalig. Dazu gehören:\n\n- ein Gespräch über Vorerkrankungen, Familiengeschichte und Lebensstil\n- eine körperliche Untersuchung mit Blutdruckmessung\n- ein Lipidprofil: Gesamtcholesterin, LDL- und HDL-Cholesterin sowie Triglyceride\n- der Nüchternblutzucker\n- eine Urinuntersuchung\n- einmalig ab 35 ein Test auf Hepatitis B und C\n\nDas ist eine gute Basis. Für viele Fragen der Männergesundheit reicht sie aber nicht aus.\n\n## Was Männer zusätzlich kennen sollten\n### Testosteron\nTestosteron beeinflusst Muskeln, Knochen, Stoffwechsel, Stimmung und Sexualität. Ein Mangel zeigt sich oft schleichend – mit Müdigkeit, weniger Lust oder mehr Bauchfett. Gemessen wird morgens, und ein auffälliger Wert wird immer durch eine zweite Messung bestätigt. Mehr dazu lesen Sie in unserem [Beitrag zum Testosteronmangel](?post=testosteronmangel-erkennen).\n\n[[video https://www.youtube.com/shorts/fNyxdAYZQnk]]\n\n### PSA\nDas prostataspezifische Antigen (PSA) ist ein Baustein der Früherkennung von Prostatakrebs. Die aktuelle S3-Leitlinie von 2025 empfiehlt, Männern ab 45 Jahren nach einer ärztlichen Aufklärung einen PSA-Test anzubieten. Die Tastuntersuchung allein wird zur Früherkennung nicht mehr empfohlen.\n\n### Langzeitblutzucker (HbA1c)\nDer Nüchternblutzucker ist eine Momentaufnahme. Der HbA1c-Wert spiegelt den durchschnittlichen Blutzucker der letzten etwa drei Monate und zeigt eine Vorstufe des Diabetes oft früher.\n\n### Niere, Leber und Blutbild\nKreatinin und die daraus berechnete Filterleistung (eGFR) zeigen, wie gut die Nieren arbeiten. Leberwerte geben Hinweise auf eine Fettleber, die bei Männern mit Bauchfett häufig ist. Das Blutbild zeigt unter anderem eine Blutarmut oder eine zu hohe Zahl roter Blutkörperchen – wichtig etwa vor und während einer Testosterontherapie.\n\n## Mehr als Blut\nEin Teil der wichtigsten Werte lässt sich ohne Labor bestimmen:\n\n- **Blutdruck:** Bluthochdruck verursacht lange keine Beschwerden, schädigt aber Gefäße, Herz und Nieren.\n- **Taillenumfang:** Er sagt mehr über das Risiko aus als das Gewicht allein, weil er das Bauchfett erfasst.\n- **Körperzusammensetzung:** Wie viel Muskel- und wie viel Fettmasse jemand hat, ist für ein gesundes Altern entscheidend.\n\n## So liest man die Werte\nJeder Laborwert hat einen Referenzbereich. Er beschreibt, wo die Werte der meisten gesunden Menschen liegen – nicht unbedingt den idealen Wert für Sie. Ein einzelner Wert ist außerdem nur eine Momentaufnahme: Tageszeit, Schlaf, Infekte, Sport oder Nahrungsergänzungsmittel können ihn verschieben. So kann zum Beispiel Kreatin den Kreatininwert erhöhen, ohne dass die Niere geschädigt ist.\n\nAussagekräftiger ist der **Verlauf**: Werte, die regelmäßig unter gleichen Bedingungen gemessen werden, zeigen, ob sich etwas verbessert oder verschlechtert. Besprechen Sie Ihre Befunde deshalb immer mit einer Ärztin oder einem Arzt.\n\n## Der Longevity-Check bei uns\n![Prof. Dr. med. Ehsan Khaljani, Facharzt für Urologie](https://i.ibb.co/jP4MG2PQ/Screenshot-2026-04-01-101340.png)\n\nIm [Longevity-Programm der URO Kliniken](?post=longevity-programm) steht die Diagnostik im ersten Monat: Blutbild, Hormonstatus mit Testosteron, DHEA und PSA, Stoffwechselwerte und die Messung der Körperzusammensetzung. Nach drei Monaten folgt die erste Zwischenbilanz mit einer Laborkontrolle. So sehen Sie schwarz auf weiß, was sich verändert.\n\n## Ihr nächster Schritt\nSie möchten wissen, wo Sie stehen? Buchen Sie das **kostenlose Video-Erstgespräch** über Doctolib. Wir besprechen Ihre Ziele und welche Untersuchungen für Sie sinnvoll sind.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "## Why know your values?\nMany conditions that limit men as they age develop for years without symptoms: raised blood lipids, early diabetes, falling testosterone or declining kidney function. If you know your values, you can act early – long before symptoms appear.\n\nNumbers have a second advantage: they make progress visible. Whether a change in diet, more exercise or a treatment works shows not only in the mirror but also in the lab.\n\n## What the statutory check-up covers\nPeople with statutory insurance in Germany are entitled to a health check every three years from age 35 (the \"Check-up 35\"); between 18 and 34 there is one check. It includes:\n\n- a conversation about previous illness, family history and lifestyle\n- a physical examination with blood pressure\n- a lipid profile: total, LDL and HDL cholesterol and triglycerides\n- fasting blood sugar\n- a urine test\n- a one-off test for hepatitis B and C from 35\n\nThat is a good basis, but it does not answer many questions about men's health.\n\n## What men should know as well\n### Testosterone\nTestosterone affects muscle, bone, metabolism, mood and sexuality. A deficiency often develops slowly – with fatigue, lower libido or more belly fat. It is measured in the morning, and an abnormal result is always confirmed by a second test. Read more in our [article on testosterone deficiency](?post=testosteronmangel-erkennen).\n\n[[video https://www.youtube.com/shorts/fNyxdAYZQnk]]\n\n### PSA\nProstate-specific antigen (PSA) is part of early detection of prostate cancer. The current German S3 guideline from 2025 recommends offering men a PSA test from age 45 after a doctor has explained its pros and cons. A rectal examination alone is no longer recommended for early detection.\n\n### Long-term blood sugar (HbA1c)\nFasting blood sugar is a snapshot. HbA1c reflects average blood sugar over roughly the last three months and often shows prediabetes earlier.\n\n### Kidneys, liver and blood count\nCreatinine and the filtration rate calculated from it (eGFR) show how well the kidneys work. Liver values point to fatty liver, which is common in men with belly fat. The blood count shows anaemia or too many red blood cells – important before and during testosterone therapy.\n\n## More than blood\nSome of the most important values need no lab:\n\n- **Blood pressure:** high blood pressure causes no symptoms for a long time but damages vessels, heart and kidneys.\n- **Waist size:** it says more about risk than weight alone, because it captures belly fat.\n- **Body composition:** how much muscle and how much fat you carry is central to healthy ageing.\n\n## How to read the values\nEvery lab value has a reference range. It shows where most healthy people's values lie – not necessarily the ideal value for you. A single result is also a snapshot: time of day, sleep, infections, exercise or supplements can shift it. Creatine, for example, can raise creatinine without any kidney damage.\n\nThe **trend** tells you more: values measured regularly under the same conditions show whether things improve or get worse. Always discuss your results with a doctor.\n\n## The longevity check with us\n![Prof. Dr. med. Ehsan Khaljani, specialist in urology](https://i.ibb.co/jP4MG2PQ/Screenshot-2026-04-01-101340.png)\n\nIn the [URO Kliniken longevity programme](?post=longevity-programm), month 1 is about diagnostics: blood count, hormone status with testosterone, DHEA and PSA, metabolic values and body composition. After three months the first review follows with a lab check, so you see in black and white what has changed.\n\n## Your next step\nWould you like to know where you stand? Book the **free first video consultation** via Doctolib. We discuss your goals and which tests make sense for you.\n\n> **Note**\n> This article is for general information and does not replace medical advice. Feel free to talk to us at one of our practices.",
+      "sources": "Gemeinsamer Bundesausschuss: Gesundheitsuntersuchungen („Check-up“) – https://www.g-ba.de/themen/methodenbewertung/ambulant/frueherkennung-krankheiten/erwachsene/gesundheitsuntersuchungen/\ngesund.bund.de: Gesundheits-Check-up für Erwachsene – https://gesund.bund.de/gesundheits-check-up-fuer-erwachsene\nDeutsches Ärzteblatt: S3-Leitlinie Prostatakarzinom, PSA-Früherkennung ab 45 (2. Juli 2025)"
+    },
+    {
+      "slug": "testosteronmangel-erkennen",
+      "status": "published",
+      "featured": "",
+      "date": "2026-12-10",
+      "category": "artikel",
+      "author": "prof-khaljani",
+      "image_url": "https://images.unsplash.com/photo-1758691463198-dc663b8a64e4?w=1600&q=80&auto=format&fit=crop",
+      "video_url": "",
+      "title_de": "Testosteronmangel erkennen: Symptome, Diagnose und Therapie",
+      "title_en": "Recognising testosterone deficiency: symptoms, diagnosis and treatment",
+      "lead_de": "Müdigkeit, weniger Lust, mehr Bauchfett – nicht immer steckt ein Testosteronmangel dahinter. Wie er sich zeigt, wie man ihn sicher feststellt und wann eine Therapie sinnvoll ist.",
+      "lead_en": "Fatigue, lower libido, more belly fat – it is not always low testosterone. How a deficiency shows, how it is reliably diagnosed and when treatment makes sense.",
+      "body_de": "## Was Testosteron im Körper macht\nTestosteron ist das wichtigste männliche Sexualhormon. Es wird vor allem in den Hoden gebildet, gesteuert von Hormonen aus Gehirn und Hirnanhangsdrüse. Testosteron wirkt auf Muskeln und Knochen, auf die Blutbildung, den Fettstoffwechsel, auf Stimmung, Antrieb und Sexualität. Wie der Körper es aus Cholesterin herstellt, erklärt dieses kurze Video:\n\n[[video https://www.youtube.com/shorts/fNyxdAYZQnk]]\n\nMit dem Alter sinkt der Spiegel bei vielen Männern langsam ab. Nicht jeder niedrige Wert ist aber eine Krankheit – entscheidend ist das Zusammenspiel von Beschwerden und Messwerten.\n\n## Typische Anzeichen\nEin Testosteronmangel kann sich unter anderem so zeigen:\n\n- weniger sexuelles Verlangen\n- Erektionsstörungen, seltener morgendliche Erektionen\n- Müdigkeit, Antriebslosigkeit, gedrückte Stimmung\n- Abbau von Muskelmasse und Kraft\n- Zunahme von Bauchfett\n\nDiese Beschwerden sind **unspezifisch**: Stress, Schlafmangel, Übergewicht, Depressionen oder andere Erkrankungen können genauso dahinterstecken. Deshalb lässt sich ein Mangel nie allein an Symptomen festmachen.\n\n## Die richtige Diagnose\nNach der Leitlinie der Europäischen Gesellschaft für Urologie (EAU) gehören zur Diagnose zwei Dinge: passende Beschwerden **und** ein erniedrigter Testosteronwert. Gemessen wird morgens, nüchtern und mindestens zweimal, weil der Spiegel im Tagesverlauf schwankt. Ergänzend bestimmen wir weitere Hormone wie LH, um zu klären, ob die Ursache in den Hoden oder in der Steuerung im Gehirn liegt.\n\nZur Abklärung gehören außerdem ein Blutbild, der PSA-Wert und die Frage nach Medikamenten, Schlaf und Gewicht. Welche Laborwerte Männer generell kennen sollten, lesen Sie in unserem [Beitrag zum Longevity-Check](?post=longevity-check-laborwerte).\n\n## Häufige Ursachen, die man behandeln kann\nOft ist ein niedriger Testosteronspiegel eine Folge – und keine eigenständige Krankheit:\n\n- **Bauchfett:** Viszerales Fett wandelt Testosteron in Östradiol um und stört die Hormonachse. Mehr im [Beitrag über Bauchfett und Abnehmspritzen](?post=bauchfett-abnehmspritze).\n- **Schlafapnoe:** Atemaussetzer in der Nacht können den Testosteronspiegel senken.\n- **Schlafmangel:** Schon eine Woche mit fünf Stunden Schlaf senkte in einer kleinen Studie das Testosteron. Mehr im [Beitrag über Schlaf](?post=schlaf-hormone-gesundheit).\n\n[[video https://www.youtube.com/shorts/g2msOW0qERQ]]\n\n## Therapie\nWo es sinnvoll ist, stehen am Anfang Gewichtsreduktion, Bewegung und besserer Schlaf. Gerade bei Übergewicht kann der Testosteronspiegel dadurch wieder steigen.\n\nIst ein Mangel sicher bestätigt und bestehen Beschwerden, kann eine **Testosterontherapie** infrage kommen – etwa als Gel oder Injektion. Sie wird ärztlich begleitet: mit regelmäßigen Kontrollen von Testosteron, Blutbild und PSA.\n\n## Wie sicher ist die Therapie?\nLange war unklar, ob Testosteron das Herz belastet. Die TRAVERSE-Studie mit 5.246 Männern zwischen 45 und 80 Jahren zeigte bei bestätigtem Mangel kein erhöhtes Risiko für schwere Herz-Kreislauf-Ereignisse. Allerdings traten unter Testosteron häufiger Vorhofflimmern, akute Nierenschädigungen und Lungenembolien auf, in einer Teilauswertung auch mehr Knochenbrüche.\n\n[[video https://www.youtube.com/shorts/pEFKaor9atU]]\n\n> **Wichtig bei Kinderwunsch**\n> Von außen zugeführtes Testosteron unterdrückt die Spermienbildung. Männer, die noch Kinder möchten, sollten das vor Beginn einer Therapie unbedingt ansprechen.\n\n## Testosteron im Longevity-Programm\nIm [Longevity-Programm der URO Kliniken](?post=longevity-programm) gibt es zwei Wege: Pfad A beginnt mit der Gewichtsnormalisierung, bevor über eine Hormontherapie entschieden wird. Pfad B ist für Männer, die medizinisch geeignet sind, direkt mit der Hormontherapie zu beginnen.\n\n## Ihr nächster Schritt\nSie möchten wissen, wo Sie stehen? Buchen Sie das **kostenlose Video-Erstgespräch** über Doctolib. Wir besprechen Ihre Ziele und welche Untersuchungen für Sie sinnvoll sind.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "## What testosterone does in the body\nTestosterone is the main male sex hormone. It is made mostly in the testes, controlled by hormones from the brain and pituitary gland. It affects muscle and bone, blood formation, fat metabolism, mood, drive and sexuality. This short video explains how the body makes it from cholesterol:\n\n[[video https://www.youtube.com/shorts/fNyxdAYZQnk]]\n\nIn many men the level falls slowly with age. But not every low value is a disease – what matters is how symptoms and lab values fit together.\n\n## Typical signs\nA testosterone deficiency can show as:\n\n- lower sexual desire\n- erectile problems, fewer morning erections\n- fatigue, lack of drive, low mood\n- loss of muscle mass and strength\n- more belly fat\n\nThese symptoms are **unspecific**: stress, lack of sleep, excess weight, depression or other illnesses can cause them too. A deficiency can never be diagnosed from symptoms alone.\n\n## The right diagnosis\nAccording to the European Association of Urology (EAU) guideline, a diagnosis needs both matching symptoms **and** a low testosterone level. It is measured in the morning, fasting and at least twice, because the level varies during the day. We also check other hormones such as LH to see whether the cause lies in the testes or in the control centre in the brain.\n\nThe work-up also includes a blood count, PSA and questions about medication, sleep and weight. Read which lab values men should know in our [longevity check article](?post=longevity-check-laborwerte).\n\n## Common causes that can be treated\nLow testosterone is often a consequence rather than a disease of its own:\n\n- **Belly fat:** visceral fat converts testosterone into oestradiol and disturbs the hormone axis. More in the [article on belly fat and weight-loss injections](?post=bauchfett-abnehmspritze).\n- **Sleep apnoea:** pauses in breathing at night can lower testosterone.\n- **Lack of sleep:** in a small study, one week of five hours' sleep a night lowered testosterone. More in the [article on sleep](?post=schlaf-hormone-gesundheit).\n\n[[video https://www.youtube.com/shorts/g2msOW0qERQ]]\n\n## Treatment\nWhere it makes sense, weight loss, exercise and better sleep come first. Especially in men with excess weight, testosterone can rise again as a result.\n\nIf a deficiency is confirmed and causes symptoms, **testosterone therapy** may be an option – for example as a gel or injection. It is supervised by a doctor, with regular checks of testosterone, blood count and PSA.\n\n## How safe is the treatment?\nFor a long time it was unclear whether testosterone strains the heart. The TRAVERSE trial with 5,246 men aged 45 to 80 with confirmed deficiency found no higher risk of major cardiovascular events. However, atrial fibrillation, acute kidney injury and pulmonary embolism were more common with testosterone, and a sub-study also found more fractures.\n\n[[video https://www.youtube.com/shorts/pEFKaor9atU]]\n\n> **Important if you want children**\n> Testosterone taken from outside suppresses sperm production. Men who still want children should raise this before starting treatment.\n\n## Testosterone in the longevity programme\nThe [URO Kliniken longevity programme](?post=longevity-programm) has two paths: path A starts with bringing weight down before deciding on hormone therapy. Path B is for men who are medically suited to start hormone therapy directly.\n\n## Your next step\nWould you like to know where you stand? Book the **free first video consultation** via Doctolib. We discuss your goals and which tests make sense for you.\n\n> **Note**\n> This article is for general information and does not replace medical advice. Feel free to talk to us at one of our practices.",
+      "sources": "EAU Guidelines on Sexual and Reproductive Health – Male Hypogonadism (aktuelle Ausgabe)\nLincoff AM et al. Cardiovascular Safety of Testosterone-Replacement Therapy (TRAVERSE). N Engl J Med 2023;389:107–117\nLeproult R, Van Cauter E. Effect of 1 Week of Sleep Restriction on Testosterone Levels in Young Healthy Men. JAMA 2011;305(21):2173–4"
+    },
+    {
+      "slug": "muskeln-krafttraining-kreatin-ab-40",
+      "status": "published",
+      "featured": "",
+      "date": "2026-12-10",
+      "category": "ratgeber",
+      "author": "prof-khaljani",
+      "image_url": "https://images.unsplash.com/photo-1790094180990-02826069d59b?w=1600&q=80&auto=format&fit=crop",
+      "video_url": "",
+      "title_de": "Muskeln als Lebensversicherung: Krafttraining und Kreatin ab 40",
+      "title_en": "Muscle as life insurance: strength training and creatine after 40",
+      "lead_de": "Ab etwa 50 verlieren Männer spürbar Muskelmasse und Kraft – mit Folgen für Stoffwechsel, Sturzrisiko und Selbstständigkeit im Alter. Die gute Nachricht: Muskeln lassen sich in jedem Alter aufbauen.",
+      "lead_en": "From around 50, men noticeably lose muscle mass and strength – with effects on metabolism, risk of falls and independence in old age. The good news: muscle can be built at any age.",
+      "body_de": "## Sarkopenie: wenn die Muskeln schwinden\nMit den Jahren nehmen Muskelmasse und Kraft ab. Fachleute sprechen von **Sarkopenie**, wenn dieser Verlust so ausgeprägt ist, dass Kraft und Leistungsfähigkeit spürbar leiden. Der Prozess beginnt schleichend und beschleunigt sich ab etwa 50 Jahren. Bewegungsmangel, zu wenig Eiweiß, chronische Erkrankungen und sinkende Hormonspiegel verstärken ihn.\n\nDer Muskelabbau ist normal – aber nicht unvermeidlich. Muskeln reagieren in jedem Alter auf Training.\n\n## Warum Muskeln für ein langes Leben zählen\nMuskeln sind weit mehr als Kraft:\n\n- **Blutzucker:** Muskeln sind der größte Verbraucher von Zucker im Körper. Mehr Muskelmasse verbessert die Insulinempfindlichkeit.\n- **Stoffwechsel:** Muskeln verbrauchen auch in Ruhe Energie und helfen, das Gewicht zu halten.\n- **Knochen:** Krafttraining setzt Reize, die die Knochen stärken.\n- **Gleichgewicht:** Kräftige Beine schützen vor Stürzen und Brüchen.\n- **Selbstständigkeit:** Treppen steigen, Einkäufe tragen, vom Boden aufstehen – im Alter entscheidet Kraft über Unabhängigkeit.\n\n## Krafttraining als Grundlage\nDie Weltgesundheitsorganisation (WHO) empfiehlt Erwachsenen, an **mindestens zwei Tagen pro Woche** muskelkräftigende Übungen für alle großen Muskelgruppen zu machen – zusätzlich zu 150 bis 300 Minuten moderater Ausdauerbewegung.\n\nEin Fitnessstudio braucht es dafür nicht. Ein einfacher Einstieg für zu Hause:\n\n1. **Kniebeugen** an einem Stuhl: hinsetzen, aufstehen – 2 bis 3 Sätze mit 10 bis 15 Wiederholungen.\n2. **Liegestütze** an Wand, Tisch oder auf dem Boden.\n3. **Ausfallschritte** im Stand, mit Halt an einer Stuhllehne.\n4. **Rudern** mit einem Widerstandsband oder zwei gefüllten Wasserflaschen.\n5. **Unterarmstütz (Plank)** für 20 bis 40 Sekunden.\n\nWichtig ist, langsam zu steigern: mehr Wiederholungen, mehr Gewicht oder langsamere Bewegungen. Wer Herz-, Gelenk- oder andere Vorerkrankungen hat, spricht vor dem Start mit seiner Ärztin oder seinem Arzt.\n\n## Eiweiß: der Baustoff\nMuskeln brauchen Eiweiß, um sich aufzubauen – und mit dem Alter reagiert der Körper schwächer auf denselben Reiz. Ältere Menschen brauchen daher eher etwas mehr Eiweiß als jüngere. Gute Quellen sind Hülsenfrüchte, Milchprodukte, Eier, Fisch und mageres Fleisch. Sinnvoll ist, das Eiweiß über die Mahlzeiten des Tages zu verteilen. Wer Nierenerkrankungen hat, sollte die Eiweißmenge ärztlich abstimmen.\n\n## Kreatin: gut untersucht\nKreatin ist ein körpereigener Stoff, der den Muskeln schnell Energie bereitstellt. Es kommt auch in Fleisch und Fisch vor. Eine Metaanalyse von 22 Studien mit 721 Teilnehmenden über 50 Jahren zeigte: Kreatin **zusammen mit Krafttraining** steigerte Muskelmasse und Kraft stärker als Training allein. Ohne Training bringt es wenig.\n\n[[video https://www.youtube.com/shorts/4I250620GtQ]]\n\n## Mythen im Faktencheck\nRund um Kreatin halten sich hartnäckige Mythen – etwa dass es Haarausfall auslöst, die Nieren schädigt oder nur etwas für Bodybuilder ist. Was die Studien dazu sagen, fasst dieses Video zusammen:\n\n[[video https://www.youtube.com/shorts/BS_rSy6fgKI]]\n\n> **Gut zu wissen vor der Blutabnahme**\n> Kreatin kann den Kreatininwert im Blut erhöhen, ohne dass die Niere geschädigt ist. Sagen Sie Ihrer Ärztin oder Ihrem Arzt vor einer Blutuntersuchung, dass Sie Kreatin einnehmen.\n\n## Testosteron und Muskeln\nTestosteron unterstützt den Muskelaufbau. Wer trotz regelmäßigen Trainings kaum Kraft gewinnt und zusätzlich müde ist oder weniger Lust verspürt, sollte seinen Testosteronspiegel prüfen lassen. Mehr dazu in unserem [Beitrag zum Testosteronmangel](?post=testosteronmangel-erkennen).\n\n![Ärztliches Gespräch: Training und Ernährung lassen sich gezielt planen](https://images.unsplash.com/photo-1758691461935-202e2ef6b69f?w=1600&q=80&auto=format&fit=crop)\n\nIm [Longevity-Programm der URO Kliniken](?post=longevity-programm) messen wir die Körperzusammensetzung und begleiten Muskelaufbau, Ernährung und Hormone ärztlich.\n\n## Ihr nächster Schritt\nSie möchten wissen, wo Sie stehen? Buchen Sie das **kostenlose Video-Erstgespräch** über Doctolib. Wir besprechen Ihre Ziele und welche Untersuchungen für Sie sinnvoll sind.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "## Sarcopenia: when muscles fade\nMuscle mass and strength decline over the years. Specialists speak of **sarcopenia** when the loss is so marked that strength and performance clearly suffer. It starts slowly and speeds up from around 50. Lack of exercise, too little protein, chronic illness and falling hormone levels make it worse.\n\nMuscle loss is normal – but not inevitable. Muscles respond to training at any age.\n\n## Why muscle matters for a long life\nMuscle is much more than strength:\n\n- **Blood sugar:** muscles are the body's biggest user of sugar. More muscle improves insulin sensitivity.\n- **Metabolism:** muscles use energy even at rest and help keep weight stable.\n- **Bones:** strength training gives bones the stimulus to stay strong.\n- **Balance:** strong legs protect against falls and fractures.\n- **Independence:** climbing stairs, carrying shopping, getting up from the floor – in old age, strength decides independence.\n\n## Strength training as the foundation\nThe World Health Organization (WHO) recommends that adults do muscle-strengthening exercise for all major muscle groups on **at least two days a week** – in addition to 150 to 300 minutes of moderate aerobic activity.\n\nYou don't need a gym. A simple start at home:\n\n1. **Squats** to a chair: sit down, stand up – 2 to 3 sets of 10 to 15.\n2. **Push-ups** against a wall, a table or on the floor.\n3. **Lunges**, holding the back of a chair.\n4. **Rows** with a resistance band or two filled water bottles.\n5. **Plank** for 20 to 40 seconds.\n\nIncrease slowly: more repetitions, more weight or slower movements. If you have heart, joint or other conditions, talk to your doctor before you start.\n\n## Protein: the building material\nMuscles need protein to grow – and with age the body responds less to the same stimulus. Older people therefore tend to need somewhat more protein than younger people. Good sources are pulses, dairy, eggs, fish and lean meat. Spreading protein across the day's meals helps. If you have kidney disease, agree the amount with your doctor.\n\n## Creatine: well studied\nCreatine is a substance the body makes itself; it provides muscles with quick energy. It is also found in meat and fish. A meta-analysis of 22 studies with 721 participants over 50 showed that creatine **combined with strength training** increased muscle mass and strength more than training alone. Without training it does little.\n\n[[video https://www.youtube.com/shorts/4I250620GtQ]]\n\n## Myths fact-checked\nStubborn myths surround creatine – that it causes hair loss, harms the kidneys or is only for bodybuilders. This video sums up what the studies say:\n\n[[video https://www.youtube.com/shorts/BS_rSy6fgKI]]\n\n> **Good to know before a blood test**\n> Creatine can raise creatinine in the blood without any kidney damage. Tell your doctor before a blood test that you take creatine.\n\n## Testosterone and muscle\nTestosterone supports muscle growth. If you hardly gain strength despite regular training and also feel tired or have less desire, have your testosterone checked. More in our [article on testosterone deficiency](?post=testosteronmangel-erkennen).\n\n![A medical consultation: training and nutrition can be planned](https://images.unsplash.com/photo-1758691461935-202e2ef6b69f?w=1600&q=80&auto=format&fit=crop)\n\nIn the [URO Kliniken longevity programme](?post=longevity-programm) we measure body composition and give medical support for muscle building, nutrition and hormones.\n\n## Your next step\nWould you like to know where you stand? Book the **free first video consultation** via Doctolib. We discuss your goals and which tests make sense for you.\n\n> **Note**\n> This article is for general information and does not replace medical advice. Feel free to talk to us at one of our practices.",
+      "sources": "WHO guidelines on physical activity and sedentary behaviour. Weltgesundheitsorganisation, 2020\nCruz-Jentoft AJ et al. Sarcopenia: revised European consensus on definition and diagnosis (EWGSOP2). Age Ageing 2019;48(1):16–31\nMetaanalyse zu Kreatin und Krafttraining bei Menschen über 50 (22 Studien, 721 Teilnehmende) – vollständige Angabe siehe Video „Muskeln ab 50“"
+    },
+    {
+      "slug": "bauchfett-abnehmspritze",
+      "status": "published",
+      "featured": "",
+      "date": "2026-12-09",
+      "category": "artikel",
+      "author": "prof-khaljani",
+      "image_url": "https://images.unsplash.com/photo-1675271007628-47bead6b5960?w=1600&q=80&auto=format&fit=crop",
+      "video_url": "",
+      "title_de": "Bauchfett und Abnehmspritze: Was Männer über GLP-1-Medikamente wissen sollten",
+      "title_en": "Belly fat and weight-loss injections: what men should know about GLP-1 drugs",
+      "lead_de": "Bauchfett ist mehr als ein kosmetisches Problem: Es ist hormonell aktiv, senkt das Testosteron und belastet Herz und Stoffwechsel. Was Abnehmspritzen leisten, was sie kosten – und warum sie allein nicht reichen.",
+      "lead_en": "Belly fat is more than a cosmetic problem: it is hormonally active, lowers testosterone and strains heart and metabolism. What weight-loss injections can do, what they cost – and why they are not enough on their own.",
+      "body_de": "## Warum gerade Bauchfett?\nFett ist nicht gleich Fett. Das Unterhautfett an Hüften und Oberschenkeln ist vergleichsweise harmlos. Das **viszerale Fett** im Bauchraum dagegen umgibt die inneren Organe und ist hormonell aktiv: Es setzt Botenstoffe frei, die Entzündungen fördern, die Insulinwirkung verschlechtern und Herz und Gefäße belasten. Ein einfacher Hinweis darauf ist der Taillenumfang.\n\n[[video https://www.youtube.com/shorts/g2msOW0qERQ]]\n\n## Der Teufelskreis\nIm Bauchfett sitzt das Enzym Aromatase. Es wandelt Testosteron in das weibliche Hormon Östradiol um. Gleichzeitig stören Insulinresistenz und Entzündung die Hormonachse im Gehirn. Die Folge: Der Testosteronspiegel sinkt – und ein niedriger Testosteronspiegel begünstigt wiederum, dass sich Fett am Bauch ansammelt und Muskeln abgebaut werden.\n\nDie gute Nachricht: Der Kreislauf lässt sich auch umkehren. Studien zeigen, dass eine Gewichtsabnahme den Testosteronspiegel erhöhen kann. Mehr zum Hormon lesen Sie im [Beitrag zum Testosteronmangel](?post=testosteronmangel-erkennen).\n\n## Wie GLP-1-Medikamente wirken\nGLP-1 ist ein körpereigenes Darmhormon. Es wird nach dem Essen ausgeschüttet, sorgt für Sättigung, verlangsamt die Magenentleerung und hilft, den Blutzucker zu regulieren. Medikamente wie **Semaglutid** ahmen diese Wirkung nach und wirken länger. Wer sie nimmt, hat weniger Hunger und isst weniger.\n\nSemaglutid wird zur Gewichtsreduktion einmal wöchentlich unter die Haut gespritzt. Seit Herbst 2026 ist der Wirkstoff in Deutschland zur Gewichtsreduktion auch als Tablette erhältlich. Verschrieben werden diese Medikamente nur nach ärztlicher Prüfung, etwa bei deutlichem Übergewicht oder Übergewicht mit Begleiterkrankungen.\n\n## Mehr als Abnehmen\nDie SELECT-Studie hat 17.604 Menschen ab 45 Jahren mit Übergewicht und bestehender Herz-Kreislauf-Erkrankung, aber ohne Diabetes untersucht. Unter Semaglutid traten **20 % weniger** schwere Herz-Kreislauf-Ereignisse wie Herzinfarkt, Schlaganfall oder Herztod auf als unter Placebo.\n\n[[video https://www.youtube.com/shorts/jarmmTKWz6I]]\n\n## Grenzen und Risiken\n- **Nebenwirkungen:** Übelkeit, Erbrechen, Durchfall oder Verstopfung sind häufig, vor allem zu Beginn. Seltener kann es zu Gallensteinen oder einer Entzündung der Bauchspeicheldrüse kommen.\n- **Muskelverlust:** Ein Teil des verlorenen Gewichts ist Muskelmasse. Krafttraining und genug Eiweiß sind deshalb Pflicht. Mehr dazu im [Beitrag über Muskeln und Krafttraining](?post=muskeln-krafttraining-kreatin-ab-40).\n- **Wiederzunahme:** Nach dem Absetzen steigt das Gewicht bei vielen wieder an, wenn sich Ernährung und Bewegung nicht dauerhaft geändert haben.\n\n## Kosten und Kasse\nZur Gewichtsreduktion gelten GLP-1-Medikamente in Deutschland als sogenannte Lifestyle-Arzneimittel. Die gesetzlichen Krankenkassen zahlen sie dafür nicht (§ 34 SGB V); die Kosten tragen Patienten selbst. Ob sich das ändert, wird derzeit diskutiert. Private Versicherungen entscheiden im Einzelfall.\n\n## Neue Wirkstoffe\nWeitere Wirkstoffe sind in Entwicklung, darunter Retatrutide, das an drei Hormonrezeptoren wirkt. Es ist noch nicht zugelassen.\n\n[[video https://www.youtube.com/shorts/pfeA7cQEz6s]]\n\n> **Vorsicht bei Angeboten aus dem Internet**\n> Abnehmspritzen ohne Rezept aus dem Internet sind häufig gefälscht oder verunreinigt. Nehmen Sie solche Mittel nur nach ärztlicher Verordnung und aus der Apotheke.\n\n## Der ärztliche Weg\n![Ärztliches Gespräch über Gewicht, Stoffwechsel und Hormone](https://images.unsplash.com/photo-1758691462863-9e1b8a863140?w=1600&q=80&auto=format&fit=crop)\n\nEine nachhaltige Gewichtsabnahme ruht auf mehreren Säulen: Diagnostik, Ernährung, Bewegung, ausreichend Schlaf und – wo es medizinisch passt – Medikamente. Im [Longevity-Programm der URO Kliniken](?post=longevity-programm) ist das **Pfad A**: erst das Gewicht, dann die Hormone.\n\n## Ihr nächster Schritt\nSie möchten wissen, wo Sie stehen? Buchen Sie das **kostenlose Video-Erstgespräch** über Doctolib. Wir besprechen Ihre Ziele und welche Untersuchungen für Sie sinnvoll sind.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "## Why belly fat?\nNot all fat is the same. Fat under the skin on hips and thighs is relatively harmless. **Visceral fat** in the abdomen, on the other hand, surrounds the internal organs and is hormonally active: it releases messengers that promote inflammation, weaken the effect of insulin and strain heart and vessels. Waist size is a simple sign of it.\n\n[[video https://www.youtube.com/shorts/g2msOW0qERQ]]\n\n## The vicious circle\nBelly fat contains the enzyme aromatase, which converts testosterone into the female hormone oestradiol. At the same time, insulin resistance and inflammation disturb the hormone axis in the brain. Testosterone falls – and low testosterone in turn makes it easier to store belly fat and lose muscle.\n\nThe good news: the circle can be reversed. Studies show that weight loss can raise testosterone. Read more in the [article on testosterone deficiency](?post=testosteronmangel-erkennen).\n\n## How GLP-1 drugs work\nGLP-1 is a gut hormone the body makes itself. It is released after eating, creates a feeling of fullness, slows stomach emptying and helps regulate blood sugar. Drugs such as **semaglutide** mimic this effect and last longer. People who take them feel less hungry and eat less.\n\nFor weight loss, semaglutide is injected under the skin once a week. Since autumn 2026 it has also been available in Germany as a tablet for weight loss. These drugs are only prescribed after a medical assessment, for example for marked obesity or excess weight with related conditions.\n\n## More than weight loss\nThe SELECT trial studied 17,604 people aged 45 and over with excess weight and existing cardiovascular disease but no diabetes. With semaglutide there were **20% fewer** major cardiovascular events such as heart attack, stroke or cardiovascular death than with placebo.\n\n[[video https://www.youtube.com/shorts/jarmmTKWz6I]]\n\n## Limits and risks\n- **Side effects:** nausea, vomiting, diarrhoea or constipation are common, especially at first. Less often, gallstones or inflammation of the pancreas can occur.\n- **Muscle loss:** part of the weight lost is muscle. Strength training and enough protein are a must. More in the [article on muscle and strength training](?post=muskeln-krafttraining-kreatin-ab-40).\n- **Weight regain:** after stopping, many people regain weight if diet and exercise have not changed for good.\n\n## Costs and insurance\nFor weight loss, GLP-1 drugs count as so-called lifestyle medicines in Germany. Statutory health insurance does not pay for them for this purpose (§ 34 SGB V); patients pay themselves. Whether this will change is under discussion. Private insurers decide case by case.\n\n## New drugs\nFurther drugs are in development, including retatrutide, which acts on three hormone receptors. It is not yet approved.\n\n[[video https://www.youtube.com/shorts/pfeA7cQEz6s]]\n\n> **Beware of offers on the internet**\n> Weight-loss injections sold online without a prescription are often fake or contaminated. Only take them on a doctor's prescription and from a pharmacy.\n\n## The medical route\n![A medical consultation about weight, metabolism and hormones](https://images.unsplash.com/photo-1758691462863-9e1b8a863140?w=1600&q=80&auto=format&fit=crop)\n\nLasting weight loss rests on several pillars: diagnostics, nutrition, exercise, enough sleep and – where medically suitable – medication. In the [URO Kliniken longevity programme](?post=longevity-programm) this is **path A**: weight first, then hormones.\n\n## Your next step\nWould you like to know where you stand? Book the **free first video consultation** via Doctolib. We discuss your goals and which tests make sense for you.\n\n> **Note**\n> This article is for general information and does not replace medical advice. Feel free to talk to us at one of our practices.",
+      "sources": "Lincoff AM et al. Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes (SELECT). N Engl J Med 2023;389:2221–2232\nPharmazeutische Zeitung: Gericht sieht Abnehmspritze als Lifestyle-Medikament (§ 34 SGB V) – https://www.pharmazeutische-zeitung.de/gericht-sieht-abnehmspritze-als-lifestyle-medikament-165160/\nDeutsches Ärzteblatt: G-BA-Vorsitzender offen für Debatte über GLP-1-Rezeptor-Agonisten als GKV-Leistung (3. August 2026)"
+    },
+    {
+      "slug": "schlaf-hormone-gesundheit",
+      "status": "published",
+      "featured": "",
+      "date": "2026-12-09",
+      "category": "ratgeber",
+      "author": "prof-khaljani",
+      "image_url": "https://images.unsplash.com/photo-1585577529540-a8095ea25427?w=1600&q=80&auto=format&fit=crop",
+      "video_url": "",
+      "title_de": "Schlaf: der unterschätzte Faktor für Hormone und Gesundheit",
+      "title_en": "Sleep: the underrated factor for hormones and health",
+      "lead_de": "Eine Woche mit fünf Stunden Schlaf pro Nacht kann das Testosteron junger Männer messbar senken. Warum Schlaf für Hormone, Gewicht und ein langes Leben so wichtig ist – und wann Schnarchen mehr als lästig ist.",
+      "lead_en": "One week of five hours' sleep a night can measurably lower testosterone in young men. Why sleep matters so much for hormones, weight and a long life – and when snoring is more than a nuisance.",
+      "body_de": "## Was im Schlaf passiert\nSchlaf ist keine Pause, sondern Arbeitszeit für den Körper. In der Nacht erholen sich Muskeln und Nervensystem, das Gehirn sortiert Erlebtes, und viele Hormone werden ausgeschüttet. Der Testosteronspiegel steigt im Schlaf an und erreicht am frühen Morgen seinen höchsten Wert. Auch der Stoffwechsel wird nachts reguliert – etwa die Hormone, die Hunger und Sättigung steuern.\n\n## Schlafmangel und Testosteron\nIn einer Studie aus Chicago schliefen zehn junge, gesunde Männer eine Woche lang nur fünf Stunden pro Nacht. Danach war ihr Testosteronspiegel tagsüber um 10 bis 15 % niedriger als nach ausreichend Schlaf. Die Studie war klein und kurz – sie zeigt aber, wie schnell Schlafmangel auf die Hormone wirkt.\n\n[[video https://www.youtube.com/shorts/a-egluHUXbc]]\n\n## Schlafmangel, Gewicht und Blutzucker\nWer zu wenig schläft, hat oft mehr Hunger, vor allem auf Süßes und Fettiges. Gleichzeitig reagieren die Zellen schlechter auf Insulin. Auf Dauer begünstigt das Übergewicht, Bauchfett und Diabetes – und damit wieder einen niedrigeren Testosteronspiegel. Mehr dazu im [Beitrag über Bauchfett und Abnehmspritzen](?post=bauchfett-abnehmspritze).\n\n## Schnarchen und Schlafapnoe\nSchnarchen ist häufig und oft harmlos. Bei einer **obstruktiven Schlafapnoe** verengen sich die oberen Atemwege im Schlaf jedoch immer wieder so stark, dass die Atmung kurz aussetzt. Der Sauerstoffgehalt im Blut sinkt, der Körper wird kurz geweckt – oft, ohne dass man es merkt. Der Schlaf ist dadurch wenig erholsam.\n\nWarnzeichen sind:\n\n- lautes, unregelmäßiges Schnarchen\n- vom Partner beobachtete Atemaussetzer\n- starke Tagesmüdigkeit, Einschlafen bei Ruhe\n- Kopfschmerzen am Morgen\n- häufiges nächtliches Wasserlassen\n\nEine Schlafapnoe belastet Herz und Kreislauf und kann den Testosteronspiegel senken. Vor einer Testosterontherapie wird deshalb nach ihr gefragt.\n\n[[video https://www.youtube.com/shorts/F88Xu-rN1To]]\n\n## Wie viel Schlaf ist genug?\nFür Erwachsene empfehlen Fachgesellschaften **mindestens sieben Stunden** Schlaf pro Nacht. Das ist ein Richtwert, keine starre Regel: Manche Menschen brauchen etwas mehr, wenige etwas weniger. Ein guter Hinweis ist, ob Sie morgens erholt aufwachen und tagsüber wach bleiben.\n\n## Besser schlafen\n- **Feste Zeiten:** an allen Tagen etwa zur gleichen Zeit ins Bett gehen und aufstehen.\n- **Licht:** morgens Tageslicht, abends gedämpftes Licht.\n- **Alkohol:** er macht müde, stört aber den Tiefschlaf und verstärkt Schnarchen.\n- **Koffein:** am Nachmittag und Abend besser meiden.\n- **Bildschirme:** die letzte Stunde vor dem Schlafen ohne Handy und Laptop.\n- **Schlafzimmer:** kühl, dunkel und ruhig.\n\n## Wann zum Arzt?\nLautes Schnarchen mit Atemaussetzern oder anhaltende Tagesmüdigkeit sollten Sie ärztlich abklären lassen. Hausarzt oder HNO-Arzt veranlassen bei Verdacht eine Untersuchung im Schlaflabor oder eine Messung zu Hause. In der Urologie kümmern wir uns um die hormonelle Seite: Wir prüfen den Testosteronspiegel und behandeln einen Mangel, wenn er sich nicht durch besseren Schlaf und Gewichtsabnahme bessert. Mehr dazu im [Beitrag zum Testosteronmangel](?post=testosteronmangel-erkennen).\n\n![Im ärztlichen Gespräch lassen sich Schlaf, Hormone und Gewicht gemeinsam betrachten](https://images.unsplash.com/photo-1758691462878-6edc3d3da1be?w=1600&q=80&auto=format&fit=crop)\n\n## Ihr nächster Schritt\nSie möchten wissen, wo Sie stehen? Buchen Sie das **kostenlose Video-Erstgespräch** über Doctolib. Wir besprechen Ihre Ziele und welche Untersuchungen für Sie sinnvoll sind.\n\n> **Hinweis**\n> Dieser Beitrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Sprechen Sie uns gern in einer unserer Praxen an.",
+      "body_en": "## What happens during sleep\nSleep is not a break but working time for the body. At night, muscles and the nervous system recover, the brain sorts what it has experienced, and many hormones are released. Testosterone rises during sleep and peaks in the early morning. Metabolism is also regulated at night – for example the hormones that control hunger and fullness.\n\n## Lack of sleep and testosterone\nIn a study from Chicago, ten young, healthy men slept only five hours a night for one week. Afterwards their daytime testosterone was 10 to 15% lower than after enough sleep. The study was small and short – but it shows how quickly lack of sleep affects hormones.\n\n[[video https://www.youtube.com/shorts/a-egluHUXbc]]\n\n## Lack of sleep, weight and blood sugar\nPeople who sleep too little are often hungrier, especially for sweet and fatty food. At the same time, cells respond less well to insulin. Over time this promotes excess weight, belly fat and diabetes – and so, again, lower testosterone. More in the [article on belly fat and weight-loss injections](?post=bauchfett-abnehmspritze).\n\n## Snoring and sleep apnoea\nSnoring is common and often harmless. In **obstructive sleep apnoea**, however, the upper airways narrow so much during sleep that breathing stops for a moment, again and again. Oxygen in the blood falls and the body briefly wakes – often without noticing. Sleep becomes much less restful.\n\nWarning signs are:\n\n- loud, irregular snoring\n- pauses in breathing noticed by a partner\n- marked daytime sleepiness, falling asleep when resting\n- headaches in the morning\n- passing urine often at night\n\nSleep apnoea strains the heart and circulation and can lower testosterone. That is why doctors ask about it before testosterone therapy.\n\n[[video https://www.youtube.com/shorts/F88Xu-rN1To]]\n\n## How much sleep is enough?\nSpecialist societies recommend **at least seven hours** of sleep a night for adults. It is a guide, not a fixed rule: some people need a little more, a few a little less. A good sign is whether you wake up rested and stay alert during the day.\n\n## Sleeping better\n- **Regular times:** go to bed and get up at about the same time every day.\n- **Light:** daylight in the morning, dim light in the evening.\n- **Alcohol:** it makes you tired but disturbs deep sleep and makes snoring worse.\n- **Caffeine:** best avoided in the afternoon and evening.\n- **Screens:** no phone or laptop in the last hour before bed.\n- **Bedroom:** cool, dark and quiet.\n\n## When to see a doctor\nLoud snoring with pauses in breathing, or lasting daytime sleepiness, should be checked by a doctor. If sleep apnoea is suspected, a GP or ENT specialist arranges a sleep lab study or a home test. In urology we look after the hormone side: we check testosterone and treat a deficiency if it does not improve with better sleep and weight loss. More in the [article on testosterone deficiency](?post=testosteronmangel-erkennen).\n\n![A medical consultation can look at sleep, hormones and weight together](https://images.unsplash.com/photo-1758691462878-6edc3d3da1be?w=1600&q=80&auto=format&fit=crop)\n\n## Your next step\nWould you like to know where you stand? Book the **free first video consultation** via Doctolib. We discuss your goals and which tests make sense for you.\n\n> **Note**\n> This article is for general information and does not replace medical advice. Feel free to talk to us at one of our practices.",
+      "sources": "Leproult R, Van Cauter E. Effect of 1 Week of Sleep Restriction on Testosterone Levels in Young Healthy Men. JAMA 2011;305(21):2173–4\nWatson NF et al. Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the AASM and SRS. Sleep 2015;38(6):843–4\nS3-Leitlinie Nicht erholsamer Schlaf/Schlafstörungen – Schlafbezogene Atmungsstörungen. Deutsche Gesellschaft für Schlafforschung und Schlafmedizin (DGSM)"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "artikel",
+      "name_de": "Artikel",
+      "name_en": "Articles",
+      "order": "1"
+    },
+    {
+      "slug": "ratgeber",
+      "name_de": "Ratgeber",
+      "name_en": "Guides",
+      "order": "2"
+    },
+    {
+      "slug": "video",
+      "name_de": "Videos",
+      "name_en": "Videos",
+      "order": "3"
+    },
+    {
+      "slug": "kliniken",
+      "name_de": "Aus den Kliniken",
+      "name_en": "Clinic news",
+      "order": "4"
+    }
+  ],
+  "authors": [
+    {
+      "slug": "prof-khaljani",
+      "name": "Prof. Dr. med. Ehsan Khaljani",
+      "role_de": "Facharzt für Urologie, F.E.B.U., MBA",
+      "role_en": "Specialist in urology, F.E.B.U., MBA",
+      "photo_url": "assets/prof-khaljani.jpg",
+      "bio_de": "Facharzt für Urologie mit Praxen in Berlin-Friedenau, Werder (Havel) und Hamburg-Sasel. Fellow of the European Board of Urology (F.E.B.U.), Master in Gesundheitsmanagement (MBA) und berufener Professor für Digital Health Management an der MSB Medical School Berlin.",
+      "bio_en": "Urology specialist with practices in Berlin-Friedenau, Werder (Havel) and Hamburg-Sasel. Fellow of the European Board of Urology (F.E.B.U.), master's degree in health management (MBA) and professor of Digital Health Management at MSB Medical School Berlin."
+    },
+    {
+      "slug": "redaktion",
+      "name": "Redaktion URO Kliniken",
+      "role_de": "Redaktion",
+      "role_en": "Editorial team",
+      "photo_url": "",
+      "bio_de": "Das Redaktionsteam der URO Kliniken.",
+      "bio_en": "The URO Kliniken editorial team."
+    }
+  ],
+  "clinics": [
+    {
+      "name_de": "URO Friedenau",
+      "name_en": "URO Friedenau",
+      "city": "Berlin",
+      "address": "Niedstraße 22, 12159 Berlin",
+      "phone": "030 826 85 083",
+      "booking_url": "https://www.doctolib.de/urologie/12159-berlin/ehsan-prof-dr-khaljani-febu-mba/",
+      "note_de": "Privatversicherte & Selbstzahler",
+      "note_en": "Private & self-pay patients",
+      "order": "1"
+    },
+    {
+      "name_de": "URO Werder",
+      "name_en": "URO Werder",
+      "city": "Werder (Havel)",
+      "address": "Brandenburger Straße 1b, 14542 Werder (Havel)",
+      "phone": "03327 741 13 51",
+      "booking_url": "https://www.doctolib.de/urologie/werder/ehsan-khaljani",
+      "note_de": "Alle Kassen, Privatversicherte & Selbstzahler",
+      "note_en": "All insurances, private & self-pay",
+      "order": "2"
+    },
+    {
+      "name_de": "URO Sasel",
+      "name_en": "URO Sasel",
+      "city": "Hamburg",
+      "address": "Bauernvogtkoppel 1 B, 22393 Hamburg",
+      "phone": "040 18067544",
+      "booking_url": "https://www.doctolib.de/urologie/12159-berlin/ehsan-prof-dr-khaljani-febu-mba/",
+      "note_de": "Privatversicherte & Selbstzahler",
+      "note_en": "Private & self-pay patients",
+      "order": "3"
+    }
+  ]
+}
