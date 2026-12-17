@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:51:58.179Z",
+  "updated": "2026-12-17T09:52:19.309Z",
   "settings": [
     {
       "key": "site_name",
@@ -284,7 +284,7 @@
     },
     {
       "slug": "longevity-check-laborwerte",
-      "status": "draft",
+      "status": "published",
       "featured": "ja",
       "date": "2026-12-11",
       "category": "ratgeber",
