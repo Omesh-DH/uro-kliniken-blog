@@ -14,6 +14,7 @@
     perPage: 8,
     showDrafts: false,       // true shows posts with status "draft" (marked), for proofreading
     cookieBanner: true,
+    cookieWall: false,       // true: one "Accept" button that every visitor has to click before using the blog
     statistics: false,
     askBeforeVideo: true,
     logoSvg: '',
@@ -47,6 +48,10 @@
     ccTitle: ['Wir respektieren Ihre Privatsphäre', 'We respect your privacy'],
     ccText: ['Technisch notwendige Speicherungen verwenden wir immer. Externe Medien (YouTube- und Facebook-Videos) laden wir nur mit Ihrer Einwilligung. Sie können Ihre Auswahl jederzeit unter „Cookie-Einstellungen“ ändern. Details in der', 'We always use technically necessary storage. External media (YouTube and Facebook videos) only load with your consent. You can change your choice at any time under "Cookie settings". Details in our'],
     ccTextStats: ['Technisch notwendige Speicherungen verwenden wir immer. Optionale Dienste (externe Medien wie YouTube und Facebook sowie Statistik) nutzen wir nur mit Ihrer Einwilligung. Sie können Ihre Auswahl jederzeit unter „Cookie-Einstellungen“ ändern. Details in der', 'We always use technically necessary storage. Optional services (external media such as YouTube and Facebook, and statistics) are only used with your consent. You can change your choice at any time under "Cookie settings". Details in our'],
+    wallTitle: ['Cookies auf diesem Blog', 'Cookies on this blog'],
+    wallText: ['Wir verwenden Cookies und ähnliche Speicherungen sowie externe Medien: Videos und Vorschaubilder kommen von YouTube und Facebook. Dabei werden Daten wie Ihre IP-Adresse an Google und Meta übertragen. Um den Blog zu nutzen, akzeptieren Sie dies bitte. Sie können Ihre Zustimmung jederzeit unter „Cookie-Einstellungen“ widerrufen.', 'We use cookies and similar storage as well as external media: videos and thumbnails come from YouTube and Facebook. Data such as your IP address is sent to Google and Meta. Please accept this to use the blog. You can withdraw your consent at any time under "Cookie settings".'],
+    wallOk: ['Cookies akzeptieren', 'Accept cookies'], wallSet: ['Sie haben Cookies und externe Medien akzeptiert. Wenn Sie dies widerrufen, können Sie den Blog erst nach erneuter Zustimmung wieder nutzen.', 'You have accepted cookies and external media. If you withdraw this, you can only use the blog again after accepting once more.'],
+    wallKeep: ['Beibehalten', 'Keep'], wallUndo: ['Widerrufen', 'Withdraw'],
     ccPrivacy: ['Datenschutzerklärung', 'privacy policy'], ccNec: ['Notwendig', 'Necessary'], ccNecT: ['Ihre Sprach- und Cookie-Auswahl. Immer aktiv.', 'Your language and cookie choice. Always on.'],
     ccMedia: ['Externe Medien', 'External media'], ccMediaT: ['YouTube- und Facebook-Videos mit Vorschaubildern. Dabei werden Daten an Google bzw. Meta übertragen.', 'YouTube and Facebook videos with thumbnails. Data is sent to Google or Meta.'],
     ccStats: ['Statistik', 'Statistics'], ccStatsT: ['Anonyme Auswertung der Nutzung, um den Blog zu verbessern.', 'Anonymous analysis of use to improve the blog.'],
@@ -357,7 +362,23 @@
     var f = el.querySelector('button:not(.ub-x), a'); if (f) f.focus();
     el.close = close; return el;
   }
+  // One button for everyone. Imprint and privacy policy stay readable without accepting.
+  function cookieWall(settings) {
+    var el, links = '<p><a href="' + esc(link({ page: 'privacy' })) + '">' + esc(u('privacy')) + '</a> · <a href="' + esc(link({ page: 'imprint' })) + '">' + esc(u('imprint')) + '</a></p>';
+    if (mediaOK()) {
+      if (!settings) return;
+      el = layer('<h2>' + esc(u('cookies')) + '</h2><p>' + esc(u('wallSet')) + '</p>' + links + '<div class="ub-btns"><button class="ub-btn solid" data-close>' + esc(u('wallKeep')) + '</button><button class="ub-btn" data-undo>' + esc(u('wallUndo')) + '</button></div>', true);
+      el.querySelector('[data-undo]').addEventListener('click', function () { try { localStorage.removeItem(CKEY); localStorage.removeItem('cg-fbthumbs'); } catch (e) { } location.reload(); });
+      return;
+    }
+    if (!settings && route().page) return;
+    el = layer('<h2>' + esc(u('wallTitle')) + '</h2><p>' + esc(u('wallText')) + '</p>' + links + '<div class="ub-btns one"><button class="ub-btn solid" data-ok>' + esc(u('wallOk')) + '</button></div>', !!route().page);
+    if (!route().page) { root.inert = true; document.documentElement.style.overflow = 'hidden'; }
+    el.querySelector('[data-ok]').focus();
+    el.querySelector('[data-ok]').addEventListener('click', function () { root.inert = false; document.documentElement.style.overflow = ''; el.close(); saveConsent({ media: true, stats: true }); });
+  }
   function cookieBanner(settings) {
+    if (CFG.cookieWall) { cookieWall(settings); return; }
     var c = consent || {}, first = !consent;
     function row(cat, n, t, on, locked) { return '<label class="ub-row"><span><b>' + esc(n) + '</b><small>' + esc(t) + '</small></span>' + (locked ? '<em>' + esc(u('always')) + '</em>' : '<input type="checkbox" class="ub-switch" data-cat="' + cat + '"' + (on ? ' checked' : '') + '>') + '</label>'; }
     var el = layer('<h2>' + esc(u('ccTitle')) + '</h2><p>' + esc(u(CFG.statistics ? 'ccTextStats' : 'ccText')) + ' <a href="' + esc(link({ page: 'privacy' })) + '">' + esc(u('ccPrivacy')) + '</a>.</p>' +
@@ -460,7 +481,7 @@
     root = document.getElementById('ub-blog'); if (!root) return;
     if (CFG.logoSvg && !document.querySelector('link[rel="icon"][data-ub]')) { var fi = document.createElement('link'); fi.rel = 'icon'; fi.type = 'image/svg+xml'; fi.setAttribute('data-ub', '1'); fi.href = 'data:image/svg+xml,' + encodeURIComponent(CFG.logoSvg); document.head.appendChild(fi); }
     bind(); if (!CFG.dataUrl) render(); applyConsent();
-    if (CFG.cookieBanner && !consent) cookieBanner(false);
+    if (CFG.cookieBanner && (!consent || CFG.cookieWall)) cookieBanner(false);
     load().then(function (src) { D = normalize(src || {}); render(); fetchFb(); }).catch(function (e) { console.warn('[ub] load failed', e); });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
