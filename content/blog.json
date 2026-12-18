@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:08:02.716Z",
+  "updated": "2026-12-18T16:08:20.131Z",
   "settings": [
     {
       "key": "site_name",
@@ -335,7 +335,7 @@
     },
     {
       "slug": "bauchfett-abnehmspritze",
-      "status": "draft",
+      "status": "published",
       "featured": "",
       "date": "2026-12-09",
       "category": "artikel",
