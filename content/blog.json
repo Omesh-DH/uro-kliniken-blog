@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:07:36.166Z",
+  "updated": "2026-12-18T16:07:54.811Z",
   "settings": [
     {
       "key": "site_name",
@@ -301,7 +301,7 @@
     },
     {
       "slug": "testosteronmangel-erkennen",
-      "status": "draft",
+      "status": "published",
       "featured": "",
       "date": "2026-12-10",
       "category": "artikel",
